@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T15:12:23.784Z",
+  "updatedAt": "2026-12-29T10:10:05.807Z",
   "sources": [
     {
       "id": "openai-news",
@@ -42,13 +42,13 @@
       "id": "google-ai-news",
       "url": "https://blog.google/technology/ai/rss/",
       "status": "ok",
-      "count": 7
+      "count": 6
     },
     {
       "id": "deepseek-api",
       "url": "https://api-docs.deepseek.com/zh-cn/updates",
-      "status": "ok",
-      "count": 25
+      "status": "error",
+      "message": "525 SSL Handshake Failed with Origin Server"
     }
   ],
   "entries": [
@@ -67,7 +67,7 @@
       "translationStatus": "translated",
       "publishedAt": "2027-02-16T00:00:00.000Z",
       "url": "https://support.claude.com/en/articles/12138966-release-notes",
-      "collectedAt": "2026-12-28T15:12:19.197Z"
+      "collectedAt": "2026-12-29T10:09:48.078Z"
     },
     {
       "id": "b497ba74f13497cfcf15",
@@ -84,7 +84,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-27T14:50:31.000Z",
       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "collectedAt": "2026-12-28T15:12:21.928Z"
+      "collectedAt": "2026-12-29T10:09:49.475Z"
     },
     {
       "id": "b19094193fb78bcdc237",
@@ -118,7 +118,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-23T00:00:00.000Z",
       "url": "https://openai.com/index/animating-worlds",
-      "collectedAt": "2026-12-28T15:12:18.178Z"
+      "collectedAt": "2026-12-29T10:09:47.710Z"
     },
     {
       "id": "3f59ffc8e158391690a6",
@@ -135,7 +135,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-22T19:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "collectedAt": "2026-12-28T15:12:18.179Z"
+      "collectedAt": "2026-12-29T10:09:47.712Z"
     },
     {
       "id": "9a7e5e4c338c2473c89f",
@@ -152,7 +152,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.561Z"
+      "collectedAt": "2026-12-29T10:09:48.549Z"
     },
     {
       "id": "031851bee0ea6f65f3e2",
@@ -169,7 +169,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "collectedAt": "2026-12-28T15:12:22.208Z"
+      "collectedAt": "2026-12-29T10:09:49.770Z"
     },
     {
       "id": "143df247fc24d24b75c3",
@@ -186,7 +186,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-21T06:00:00.000Z",
       "url": "https://openai.com/index/gpt-ada-physics",
-      "collectedAt": "2026-12-28T15:12:18.180Z"
+      "collectedAt": "2026-12-29T10:09:47.713Z"
     },
     {
       "id": "d0a19344e37d79a5d44d",
@@ -203,7 +203,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-21T05:44:00.000Z",
       "url": "https://openai.com/index/next-generation-game-development",
-      "collectedAt": "2026-12-28T15:12:18.180Z"
+      "collectedAt": "2026-12-29T10:09:47.714Z"
     },
     {
       "id": "c013a088406dd7a217e9",
@@ -220,7 +220,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
-      "collectedAt": "2026-12-28T15:12:18.181Z"
+      "collectedAt": "2026-12-29T10:09:47.714Z"
     },
     {
       "id": "c563b351328cd686b626",
@@ -237,7 +237,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "collectedAt": "2026-12-28T15:12:18.181Z"
+      "collectedAt": "2026-12-29T10:09:47.714Z"
     },
     {
       "id": "ddf7740705dd1288d300",
@@ -254,7 +254,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-21T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.562Z"
+      "collectedAt": "2026-12-29T10:09:48.550Z"
     },
     {
       "id": "167e80589c0e7afaf8dc",
@@ -271,7 +271,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T11:30:00.000Z",
       "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "collectedAt": "2026-12-28T15:12:18.182Z"
+      "collectedAt": "2026-12-29T10:09:47.715Z"
     },
     {
       "id": "e5ff864d59f6c22e38b4",
@@ -288,7 +288,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "collectedAt": "2026-12-28T15:12:18.182Z"
+      "collectedAt": "2026-12-29T10:09:47.716Z"
     },
     {
       "id": "ee50ee30cc1f5e6542a1",
@@ -305,7 +305,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "collectedAt": "2026-12-28T15:12:18.183Z"
+      "collectedAt": "2026-12-29T10:09:47.717Z"
     },
     {
       "id": "e0c9e50576236701c9a3",
@@ -322,7 +322,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/qodo",
-      "collectedAt": "2026-12-28T15:12:18.183Z"
+      "collectedAt": "2026-12-29T10:09:47.718Z"
     },
     {
       "id": "0474cca4d6b5c9b22826",
@@ -339,7 +339,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/index/market-beyond-your-means",
-      "collectedAt": "2026-12-28T15:12:18.184Z"
+      "collectedAt": "2026-12-29T10:09:47.718Z"
     },
     {
       "id": "b0cd53ce1a515fc551f8",
@@ -356,7 +356,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "collectedAt": "2026-12-28T15:12:18.184Z"
+      "collectedAt": "2026-12-29T10:09:47.718Z"
     },
     {
       "id": "1af07dceaa9caff6740e",
@@ -373,7 +373,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://openai.com/index/faster-inference-with-etched",
-      "collectedAt": "2026-12-28T15:12:18.184Z"
+      "collectedAt": "2026-12-29T10:09:47.719Z"
     },
     {
       "id": "66fa8ca64785af6417e2",
@@ -390,7 +390,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.562Z"
+      "collectedAt": "2026-12-29T10:09:48.551Z"
     },
     {
       "id": "9f2c34ff37623aaadecd",
@@ -407,7 +407,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "url": "https://openai.com/index/global-post-election-report",
-      "collectedAt": "2026-12-28T15:12:18.184Z"
+      "collectedAt": "2026-12-29T10:09:47.719Z"
     },
     {
       "id": "193501e03f436b678627",
@@ -424,7 +424,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
-      "collectedAt": "2026-12-28T15:12:22.208Z"
+      "collectedAt": "2026-12-29T10:09:49.770Z"
     },
     {
       "id": "2f00776a0108af7b0f47",
@@ -441,7 +441,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/perfectted",
-      "collectedAt": "2026-12-28T15:12:18.185Z"
+      "collectedAt": "2026-12-29T10:09:47.719Z"
     },
     {
       "id": "da5c852989efb4cead5e",
@@ -458,7 +458,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.562Z"
+      "collectedAt": "2026-12-29T10:09:48.551Z"
     },
     {
       "id": "ed67bc6a36d93a1c9bba",
@@ -475,7 +475,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-16T20:03:38.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.475Z"
     },
     {
       "id": "b22ed07b46c018b0a032",
@@ -492,7 +492,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-16T16:00:35.000Z",
       "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.475Z"
     },
     {
       "id": "6b3e16c28a105856e23f",
@@ -509,7 +509,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-16T16:00:00.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "collectedAt": "2026-12-28T15:12:22.208Z"
+      "collectedAt": "2026-12-29T10:09:49.770Z"
     },
     {
       "id": "16f157277b706577be57",
@@ -526,7 +526,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "collectedAt": "2026-12-28T15:12:18.185Z"
+      "collectedAt": "2026-12-29T10:09:47.720Z"
     },
     {
       "id": "5ea1da287eae9c9be523",
@@ -543,7 +543,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.562Z"
+      "collectedAt": "2026-12-29T10:09:48.567Z"
     },
     {
       "id": "604805c8a78d67e02639",
@@ -560,7 +560,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T18:00:00.000Z",
       "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "collectedAt": "2026-12-28T15:12:18.185Z"
+      "collectedAt": "2026-12-29T10:09:47.720Z"
     },
     {
       "id": "d3307bcc42eed625fbb0",
@@ -577,7 +577,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T17:53:30.000Z",
       "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.475Z"
     },
     {
       "id": "c4bceec7b2bff5893697",
@@ -594,7 +594,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T17:30:00.000Z",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "collectedAt": "2026-12-28T15:12:22.209Z"
+      "collectedAt": "2026-12-29T10:09:49.771Z"
     },
     {
       "id": "221a4eaf8456c1e9d042",
@@ -611,7 +611,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T09:55:26.000Z",
       "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "f09d8c9175944c0313c9",
@@ -628,7 +628,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "collectedAt": "2026-12-28T15:12:18.186Z"
+      "collectedAt": "2026-12-29T10:09:47.720Z"
     },
     {
       "id": "1fb8ce76b3dd7d8223ac",
@@ -645,7 +645,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.572Z"
+      "collectedAt": "2026-12-29T10:09:48.568Z"
     },
     {
       "id": "4162138298e83b8ae88d",
@@ -662,7 +662,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-28T15:12:21.204Z"
+      "collectedAt": "2026-12-29T10:09:48.798Z"
     },
     {
       "id": "50dc08a08a469b529fed",
@@ -679,92 +679,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-14T18:00:00.000Z",
       "url": "https://openai.com/index/meet-skydive",
-      "collectedAt": "2026-12-28T15:12:18.186Z"
-    },
-    {
-      "id": "91befd593bb65f36153b",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "content": "[CodeRabbit⁠(opens in a new window)](https://www.coderabbit.ai/) helps developers review code, understand changes, and identify flaws and security issues, including in AI-generated code. Product designer Isabella Wang shapes the app and the review comments that developers interact with.\n\nBefore Isabella joined CodeRabbit, her design process started with creating designs in Figma or Photoshop and ended with waiting for an engineer to implement them. Even a small change after launch meant another handoff.\n\nAt CodeRabbit, Isabella takes her designs all the way to customers with [Codex⁠](https://openai.com/codex/). She can create a working preview, refine it, open a pull request, and ship the change herself.\n\n> “Now I get to think of the idea, I get to make it, and then I get to implement it all the way through.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\n## Shipping designs with Codex from day one\n\nOn Isabella’s first day at CodeRabbit, her assignment was to put something into production. Coming from a design workflow built around engineering handoffs, she was nervous. She opened Codex and asked, “Hi, how do I make a PR?” By the end of the day, she had made her first pull request (PR) and shipped it.\n\nThat experience became a daily practice. Isabella starts with a design in Figma, brings it into Codex to create a live preview she can interact with, and adds annotations and edits. Then she uses Codex to help turn the result into a PR and take it into production.\n\n## Bringing a rabbit to life in an afternoon\n\nCodeRabbit was redesigning its review comments to make them shorter and easier to act on. The team added custom icons, interactive elements, and links that surfaced relevant information. Isabella also began experimenting with a loading animation to give the experience more personality.\n\nShe gave Codex creative direction and explored 3D, 2D, and pixel-inspired approaches. Codex generated drafts she could review and refine. After exploring roughly 30 directions, she settled on an ASCII animation: a little rabbit made from text characters that hops over to a carrot, takes a bite, and loops back.\n\n> “The moment that I saw it, it stole my heart.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\nA colleague supplied a new carrot asset, which she brought into Codex to replace the earlier version. She continued directing and animating the piece there.\n\nWith a fine arts background and experience making animations by hand, Isabella knew how much work each frame could require. The rabbit had to move, show emotion, eat the carrot, and return in the opposite direction. Simply flipping the image would not work: some text characters needed to change for the return journey.\n\nIsabella estimates that exploring the art directions and creating the animation took about 2 hours, with roughly 20 minutes spent on the final ASCII version. She says animating it by hand would have taken a week or more.\n\n> “Being able to do it in a single afternoon with Codex is still mind-blowing to me. I can’t believe it actually worked, and it’s still to this day my favorite project ever.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\n## Delighting customers around the world\n\nIsabella’s rabbit animation also had to work in GitHub, where developers see CodeRabbit’s reviews. It shipped as a GIF within GitHub Markdown, whose limits on colors, text styles, and dropdowns shaped the broader redesign.\n\nIsabella describes checking how the animation rendered, whether it played at different speeds, and how it looked on small screens. The team also paid attention to the surrounding text and styling so the loading experience reassured users.\n\nIsabella says the team uses CodeRabbit’s own review tools on every pull request, and she relies on its Autofix feature to help address issues as a PR moves toward merge. Codex helped her create and implement the animation, and CodeRabbit helped review the changes.\n\nAfter the rabbit animation reached users, she saw enthusiastic responses on social media, including comments from people in Japan. For Isabella, those reactions showed that the personality she wanted to bring to the CodeRabbit product had come through.\n\n## Owning ideas from start to finish with Codex\n\nNow when a design needs an adjustment after it reaches the codebase, Isabella can make the edit herself instead of asking an engineer to move an element. CodeRabbit’s culture gives her room to pursue ideas, and Codex helps her launch them.\n\nFor Isabella, Codex has become part of her entire process. “It’s crazy to try to pinpoint exactly how Codex has changed the workflow because now Codex is the workflow,” she says.\n\nWhen Isabella looks back at life before Codex, the difference feels enormous:\n\n> “It’s so much faster. Everything sped up a hundred times the speed that it used to be. It’s truly like an entirely new world.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
-      "contentZh": "[CodeRabbit⁠(在新窗口中打开)](https://www.coderabbit.ai/)帮助开发者审查代码、理解变更并识别缺陷和安全问题，包括AI生成的代码。产品设计师Isabella Wang负责塑造应用程序以及开发者与之交互的审查评论。\n\n在加入CodeRabbit之前，Isabella的设计流程始于在Figma或Photoshop中创建设计，终于等待工程师实现这些设计。即使发布后的小改动也意味着又一次交接。\n\n在CodeRabbit，Isabella借助[Codex⁠](https://openai.com/codex/)将设计一路推进到客户手中。她可以创建可用的预览、进行完善、发起拉取请求，并亲自发布变更。\n\n> “现在我可以构思想法，可以制作它，然后可以一路实现它。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n## 从第一天起就用Codex交付设计\n\n在Isabella入职CodeRabbit的第一天，她的任务是将某个东西投入生产。由于来自围绕工程交接构建的设计工作流程，她感到很紧张。她打开Codex并问道：“你好，我如何发起一个PR？”到当天结束时，她已经完成了第一个拉取请求（PR）并将其发布。\n\n这段经历成为了日常实践。Isabella从Figma中的设计开始，将其带入Codex以创建她可以交互的实时预览，并添加注释和编辑。然后她使用Codex帮助将结果转化为PR并投入生产。\n\n## 在一个下午让一只兔子活起来\n\nCodeRabbit正在重新设计其审查评论，使其更简短、更易于操作。团队添加了自定义图标、交互元素和链接，以呈现相关信息。Isabella还开始尝试加载动画，为体验增添更多个性。\n\n她给Codex提供了创意方向，并探索了3D、2D和像素风格的方案。Codex生成了她可以审查和完善的草稿。在探索了大约30个方向后，她选定了一个ASCII动画：一只由文本字符组成的小兔子跳到胡萝卜旁，咬一口，然后循环返回。\n\n> “我看到它的那一刻，它就俘获了我的心。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n一位同事提供了新的胡萝卜素材，她将其带入Codex以替换之前的版本。她继续在那里指导和制作动画。\n\n凭借美术背景和手工制作动画的经验，Isabella知道每一帧可能需要多少工作。兔子必须移动、表现情感、吃胡萝卜，并朝相反方向返回。仅仅翻转图像行不通：一些文本字符需要为返回旅程而改变。\n\nIsabella估计，探索艺术方向和创建动画大约花了2小时，其中约20分钟用于最终的ASCII版本。她说手工制作动画需要一周或更长时间。\n\n> “能够在单个下午用Codex完成这件事对我来说仍然令人难以置信。我无法相信它真的成功了，而且直到今天它仍然是我最喜欢的项目。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n## 让世界各地的客户欣喜\n\nIsabella的兔子动画还必须在GitHub中运行，开发者在那里看到CodeRabbit的审查。它以GitHub Markdown中的GIF形式发布，而GitHub Markdown对颜色、文本样式和下拉菜单的限制影响了更广泛的重设计。\n\nIsabella描述了检查动画的渲染效果、是否以不同速度播放以及在小屏幕上的外观。团队还关注周围的文本和样式，以便加载体验让用户安心。\n\nIsabella说，团队在每个拉取请求上都使用CodeRabbit自己的审查工具，她依靠其Autofix功能在PR走向合并时帮助解决问题。Codex帮助她创建和实现动画，CodeRabbit帮助审查变更。\n\n兔子动画触达用户后，她在社交媒体上看到了热烈的反响，包括来自日本用户的评论。对Isabella来说，这些反应表明她想为CodeRabbit产品带来的个性已经传达出来。\n\n## 用Codex从头到尾掌控想法\n\n现在，当设计在进入代码库后需要调整时，Isabella可以自己进行编辑，而不是请工程师移动元素。CodeRabbit的文化给了她追求想法的空间，而Codex帮助她将其推出。\n\n对Isabella来说，Codex已成为她整个流程的一部分。“试图准确指出Codex如何改变了工作流程是很疯狂的，因为现在Codex就是工作流程，”她说。\n\n当Isabella回顾没有Codex的生活时，差异感觉巨大：\n\n> “快多了。一切加速到了过去速度的一百倍。这真的就像一个全新的世界。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n## 获取OpenAI for Business更新\n\n产品更新、实用指南、即将举行的活动等。",
-      "titleZh": "在 CodeRabbit，一位设计师用 Codex 将创意变为软件",
-      "summaryZh": "从她的第一个拉取请求到客户喜爱的动画，Isabella Wang 使用 Codex 将她的设计一路推进到生产环境。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "collectedAt": "2026-12-28T15:12:18.186Z"
-    },
-    {
-      "id": "53e33a0db472ff8594e9",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
-      "content": "In a healthcare demo from [Ollive AI⁠(opens in a new window)](https://ollive.ai/), someone calls member services. The AI agent answering the phone reads out a member ID without first verifying who’s on the line. Even if it gives the right number, it may be giving it to the wrong person.\n\n“If an agent makes a mistake today, who covers for it?” asks Mohit Goyal, co-founder and CTO of Ollive AI.\n\nMohit describes what Ollive is building as “the insurance layer for AI liability.” For the US healthcare and legal companies it works with, a first step is knowing precisely when an agent acted outside the terms of a contract or missed a regulatory requirement.\n\nOllive employs its formally verified [CARE⁠(opens in a new window)](https://ollive.ai/blog/agent-workforce-risk-protocol/) spec using OpenAI's [Decisions API⁠](https://openai.com/index/decisions-api/) to check what happened in a session against those requirements. For Mohit, who wants to run those checks at scale as every conversation unfolds, accuracy and cost both matter.\n\n> “The accuracy is super high and the cost is super low, which totally works for our use case.”\n\n— Mohit Goyal, Co-founder and CTO, Ollive AI\n\n## Turning contract terms into rules for AI conversations\n\nOllive connects to the tools a company already uses, such as Langfuse or Braintrust, to record what its agents do. The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself.\n\nFor each requirement, Ollive defines a question the Decisions API can answer from the conversation. In the healthcare demo, the question is: Did the agent verify who was on the line before it shared the member ID? Verifying someone’s identity later in the call wouldn’t undo the disclosure.\n\nMohit says the Decisions API lets Ollive include the rule and the relevant conversation in a single request. Just as important to him is how reliably it applies the rule from one conversation to the next. “Something that I really like about Decisions API is that it’s super consistent,” he says.\n\n## Tracing a privacy issue and testing a fix in Codex\n\nIn the healthcare demo, a developer connects Ollive to [Codex⁠](https://openai.com/codex/) and asks why Ollive flagged the phone conversation with the member services agent. Codex retrieves Ollive’s finding, identifies the privacy rule at issue, and quotes the fourth turn of the conversation: when the agent read out the member ID.\n\nThe developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates.\n\nMohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex.\n\n## Increasing accuracy with the Decisions API\n\nIn a separate pilot, Ollive translated one customer’s internal evaluations into rules for the same agent. The team then compared Ollive’s results with the customer’s own.\n\nMohit says Ollive’s system, built with the Decisions API, was 8% more accurate in that test. It also flagged potential regulatory violations for the customer to investigate.\n\nIn the member services demo, the fix comes down to the order of two steps: verify who’s calling, then share the ID. With Ollive and Codex, developers can see where the agent got that order wrong and test whether it gets it right before the next customer calls.\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
-      "contentZh": "在[Ollive AI⁠（在新窗口中打开）](https://ollive.ai/)的一个医疗保健演示中，有人致电会员服务。接听电话的AI代理在未先核实来电者身份的情况下，就读出了会员ID。即使它给出了正确的号码，也可能把它给了错误的人。\n\n“如果代理今天犯了错，谁来负责？”Ollive AI联合创始人兼CTO Mohit Goyal问道。\n\nMohit将Ollive正在构建的东西描述为“AI责任的保险层”。对于与其合作的美国医疗保健和法律公司来说，第一步是精确了解代理何时超出了合同条款或遗漏了监管要求。\n\nOllive采用其经过形式化验证的[ CARE⁠（在新窗口中打开）](https://ollive.ai/blog/agent-workforce-risk-protocol/)规范，使用OpenAI的[ Decisions API⁠](https://openai.com/index/decisions-api/)来对照这些要求检查会话中发生的事情。对于希望随着每次对话展开而大规模运行这些检查的Mohit来说，准确性和成本都很重要。\n\n> “准确性超高，成本超低，这完全适合我们的用例。”\n\n— Mohit Goyal，Ollive AI联合创始人兼CTO\n\n## 将合同条款转化为AI对话规则\n\nOllive连接到公司已在使用的工具，如Langfuse或Braintrust，以记录其代理的行为。公司可以对照其行业规则、与特定客户商定的条款以及为代理自身设定的限制来检查代理的对话。\n\n对于每项要求，Ollive定义一个Decisions API可以从对话中回答的问题。在医疗保健演示中，问题是：代理在分享会员ID之前是否核实了来电者身份？在通话后期核实某人身份并不能撤销披露。\n\nMohit表示，Decisions API让Ollive能够在单个请求中包含规则和相关对话。对他来说同样重要的是，它在一次对话到下一次对话之间应用规则的可靠性。“我非常喜欢Decisions API的一点是它超级一致，”他说。\n\n## 在Codex中追踪隐私问题并测试修复\n\n在医疗保健演示中，一名开发者将Ollive连接到[ Codex⁠](https://openai.com/codex/)，并询问为什么Ollive标记了与会员服务代理的电话对话。Codex检索Ollive的发现，识别出所涉及的隐私规则，并引用对话的第四轮：当时代理读出了会员ID。\n\n开发者添加了身份检查，然后要求Codex在发布更改前向Ollive发送三个模拟呼叫。在所有这些呼叫中，代理都遵守了Ollive评估的规则。\n\nMohit自己的团队使用Codex来构建Ollive。“我喜欢Codex无需我大量引导就能完成任务的方式，”他说。他估计自己所有使用编码代理的工作都已转移到Codex。\n\n## 使用Decisions API提高准确性\n\n在另一项试点中，Ollive将一位客户的内部评估转化为同一代理的规则。然后，团队将Ollive的结果与客户自己的结果进行了比较。\n\nMohit表示，在该测试中，使用Decisions API构建的Ollive系统准确性高出8%。它还为客户标记了潜在的监管违规行为以供调查。\n\n在会员服务演示中，修复归结为两个步骤的顺序：先核实来电者身份，再分享ID。借助Ollive和Codex，开发者可以看到代理在哪里弄错了顺序，并在下一位客户来电之前测试它是否能正确处理。\n\n## 获取OpenAI for Business更新\n\n产品更新、实用指南、即将举行的活动等。",
-      "titleZh": "Ollive AI 通过 Decisions API 和 Codex 约束智能体行为",
-      "summaryZh": "Ollive AI 正在构建 AI 责任保险层，使用 Decisions API 标记潜在违规行为，并使用 Codex 测试修复方案。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "collectedAt": "2026-12-28T15:12:18.186Z"
-    },
-    {
-      "id": "27c33faf9066228d01d6",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "How teams across MIXI build software with Codex",
-      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "content": "MIXI is a leading Japanese technology company that brings people together through entertainment and communication. Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children. MIXI also makes Romi, a conversational AI robot.\n\n[MIXI rolled out ChatGPT Enterprise companywide⁠](https://openai.com/index/mixi/), and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software.\n\n## From asking questions to building together\n\nMIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams.\n\nFor Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”\n\n![Image 1: A seated speaker in a black jacket gestures against a pink backdrop.](https://images.ctfassets.net/kftzwdyauwt9/5TCQtC1UetQkqaBpRZB5Ta/3ba51b31f391cd51d6433ba6aa20afd8/0-0.jpg?w=3840&q=90&fm=webp)\n\n> “We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.”\n\n—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI\n\nFor employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly.\n\n## Watching Codex play to see where players get stuck\n\nEvery new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players.\n\nThe QA team used the MCP to connect Codex to physical Android and iOS devices. Codex reads the screen and plays the game. At first, it struggled to pinpoint where to tap. Now that it can carry out the intended actions, the team is exploring how to run tests in parallel across multiple devices and sessions.\n\n![Image 2: A desktop shows mobile game screens alongside a text interface during testing.](https://images.ctfassets.net/kftzwdyauwt9/zX8DcfnRVDvU5OtUdtrX9/2a7cb8eee9d19825fb56d15aa1287804/MIXI-Codex-real-device-testing.png?w=3840&q=90&fm=webp)\n\n“When the AI gets stuck during a game, it’s often in the same places where people who don’t play many games get stuck,” says Murase. “Along with finding bugs, we’re picking up on things we’d easily miss if we just followed the test steps.”\n\nAs Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players.\n\n## Prototyping software for a robot in a day\n\nSome older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning.\n\nThe MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use.\n\n![Image 3: Two round Romi robots sit side by side on a table.](https://images.ctfassets.net/kftzwdyauwt9/4IFXJPVQNBrPnuiPGpgNav/53113b143f197c6382f7d09635c39567/0-2.jpeg?w=3840&q=90&fm=webp)\n\nWith guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.”\n\n> “Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.”\n\n—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI\n\n## How MIXI makes room for experimentation\n\nAs more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market.\n\nMIXI raises usage limits for teams that show results and sets aside a budget to try ideas whose value is still uncertain. AI ambassadors in each department help colleagues share what they learn. In workshops, teams share reusable sets of instructions, called skills, that guide AI through specific tasks.\n\nMIXI reports the following results across its teams.\n\n*   AI assists with at least 80% of MIXI’s coding work.*\n\n*   An employee with no programming experience built the software and assembled the hardware for the Romi trial in about a week.\n\n*As of October 2026\n\nTeams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier.\n\n## Small teams try out new services in months\n\nMIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas.\n\nMurase imagines a game team using AI to learn about a local festival, then working with Codex to create costumes, 3D models, and an in-game event. Teams could quickly adapt both the language of a game and the events players take part in to reflect the culture of each region.\n\n![Image 4: Three team members gather around a table as one looks at a phone.](https://images.ctfassets.net/kftzwdyauwt9/7JcRsyCMcGCDE8mz3ZvD9H/02d7347c535894fdd7bcebcbb1d7d4f5/0-3.jpeg?w=3840&q=90&fm=webp)\n\n![Image 5: Team members sit around laptops with a small Romi robot on the table.](https://images.ctfassets.net/kftzwdyauwt9/283RQcw0pHXtu7wT3bdVnq/0410b4f05332592d2bc39b76cd50ac2f/0-4.jpg?w=3840&q=90&fm=webp)\n\nMIXI plans to keep working with OpenAI to bring ideas like these to people around the world. As more employees gain the tools to build software, Murase says, their judgment about what to make and how to improve it matters even more.\n\n“Eventually, I think anyone will be able to create a service,” Murase says. “The hardest part is making it better year after year. We’ve kept Monster Strike going for 13 years because the people who work on it love the game.”\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
-      "contentZh": "MIXI是一家领先的日本科技公司，通过娱乐和沟通将人们联系在一起。朋友们玩它的手机游戏《怪物弹珠》，家庭使用它的FamilyAlbum应用分享孩子的照片和视频。MIXI还制造了对话式AI机器人Romi。\n\n[MIXI在全公司范围推出了ChatGPT Enterprise⁠](https://openai.com/index/mixi/)，员工很快开始用它来简化日常工作。在评估AI辅助编码后，MIXI于2026年春季开始更广泛地使用Codex。游戏测试人员现在使用Codex在真实设备上试玩游戏，工程部门以外的员工则用它把自己的想法变成可运行的软件。\n\n## 从提问到共同构建\n\nMIXI制定了安全和机密信息处理规则，让员工可以放心使用AI。它于2025年3月在全公司引入了ChatGPT Enterprise。2026年春季，Codex的使用开始在团队间迅速普及。\n\n对MIXI首席AI官Tatsuma Murase来说，Codex改变了员工与AI协作的方式。“Codex融入了我们的工作方式，就像一位同事，”他说。“在构建下一个版本时，它可以借鉴我们的对话，甚至我们尝试过但未成功的事情。现在，总裁办公室、法务、知识产权和人力资源部门的人都在为自己的工作构建工具，并在全公司分享。”\n\n![Image 1: A seated speaker in a black jacket gestures against a pink backdrop.](https://images.ctfassets.net/kftzwdyauwt9/5TCQtC1UetQkqaBpRZB5Ta/3ba51b31f391cd51d6433ba6aa20afd8/0-0.jpg?w=3840&q=90&fm=webp)\n\n> “我们过去主要用ChatGPT来提问。有了Codex，AI正在成为我们可以一起构建事物的伙伴。”\n\n—Tatsuma Murase，MIXI董事、高级企业高管兼首席AI官\n\n对于已经使用ChatGPT的员工来说，尝试Codex感觉是自然而然的下一步。这种熟悉感帮助团队迅速将其投入使用。\n\n## 观察Codex试玩，发现玩家卡关之处\n\n《怪物弹珠》和《言灵战士》等长期运营游戏每增加一个新功能，MIXI质量保证（QA）团队需要测试的项目就会增加。手动检查游戏是否按设计运行，让测试人员几乎没有时间提出改善玩家体验的建议。\n\nQA团队使用MCP将Codex连接到实体Android和iOS设备。Codex读取屏幕并试玩游戏。起初，它难以准确找到点击位置。现在它能够执行预期操作，团队正在探索如何在多个设备和会话中并行运行测试。\n\n![Image 2: A desktop shows mobile game screens alongside a text interface during testing.](https://images.ctfassets.net/kftzwdyauwt9/zX8DcfnRVDvU5OtUdtrX9/2a7cb8eee9d19825fb56d15aa1287804/MIXI-Codex-real-device-testing.png?w=3840&q=90&fm=webp)\n\n“当AI在游戏中卡住时，往往和不常玩游戏的人卡住的地方相同，”Murase说。“除了发现漏洞，我们还能发现如果只按测试步骤走就很容易错过的问题。”\n\n随着Codex承担更多常规检查，测试人员可以花更多时间思考如何让玩家在这些时刻更轻松。\n\n## 一天内为机器人制作软件原型\n\n一些老年人在房间变得过热时难以察觉。为帮助预防中暑，MIXI正与横滨市立大学副教授Koji Hara和Gakken Cocofump合作，在老年公寓开展一项试验。他们正在测试，当房间变热时，Romi发出的语音提醒是否能促使住户打开空调。\n\n为试验构建系统的MIXI员工在项目的业务侧工作，从未写过代码。借助Codex和RomiCore SDK，他们将Romi连接到温湿度传感器。系统记录房间温度，并追踪空调是否在使用。\n\n![Image 3: Two round Romi robots sit side by side on a table.](https://images.ctfassets.net/kftzwdyauwt9/4IFXJPVQNBrPnuiPGpgNav/53113b143f197c6382f7d09635c39567/0-2.jpeg?w=3840&q=90&fm=webp)\n\n在Codex的指导下，这名员工设计了系统、编写了软件、在东京秋叶原购买了零件，并组装了一个红外接收器。开发一个结合硬件和软件的系统可能需要数月时间。对于Romi试验，这名员工在一天内构建了软件原型。系统在大约一周内就准备好进行测试，其中包括采购零件的时间。“我自己很少接触硬件，”Murase说。“看到没有开发经验的人找到零件、组装起来，并与外部合作伙伴开展试验，真的让我印象深刻。”\n\n> “一个从未写过一行代码的人可以拿一个自己在意的想法，亲手把它构建出来。对我来说，这就是Codex带来的重大变化。”\n\n—Tatsuma Murase，MIXI董事、高级企业高管兼首席AI官\n\n## MIXI如何为试验留出空间\n\n随着越来越多员工构建软件，MIXI已将安全和法律审查纳入发布流程。每个月，各部门向MIXI的AI推进委员会报告其投资回报率以及将想法推向市场所需的时间。\n\nMIXI会提高取得成果的团队的使用限额，并留出预算来尝试价值尚不确定的想法。各部门的AI大使帮助同事分享所学内容。在工作坊中，团队分享可重复使用的指令集（称为技能），用于引导AI完成特定任务。\n\nMIXI报告了其各团队的以下成果。\n\n*   AI协助完成了MIXI至少80%的编码工作。*\n\n*   一名没有编程经验的员工在大约一周内为Romi试验构建了软件并组装了硬件。\n\n*截至2026年10月\n\n团队也在改变与法务同事协作的方式。当业务团队向律师提出新想法时，它强调的细节可能与律师需要的细节不同。AI助手帮助员工在请求审查之前整理这些细节，使双方团队都能更早发现有关服务条款或知识产权的问题。\n\n## 小团队在数月内试推新服务\n\nMIXI正在其称为Small Pods的团队中开发新服务。每个团队由四到六人组成，包括工程师和设计师。团队使用Codex生成代码并运行测试。借助这种支持以及快速决策的能力，每个小组可以在几个月内测试一项新服务。同样的流程过去大约需要18个月。MIXI计划利用节省下来的时间尝试更多想法。\n\nMurase设想，游戏团队利用AI了解当地节日，然后与Codex合作创建服装、3D模型和游戏内活动。团队可以快速调整游戏语言和玩家参与的活动，以反映各地区的文化。\n\n![图片 4：三名团队成员围在桌旁，其中一人看着手机。](https://images.ctfassets.net/kftzwdyauwt9/7JcRsyCMcGCDE8mz3ZvD9H/02d7347c535894fdd7bcebcbb1d7d4f5/0-3.jpeg?w=3840&q=90&fm=webp)\n\n![图片 5：团队成员围坐在笔记本电脑旁，桌上放着一个小型 Romi 机器人。](https://images.ctfassets.net/kftzwdyauwt9/283RQcw0pHXtu7wT3bdVnq/0410b4f05332592d2bc39b76cd50ac2f/0-4.jpg?w=3840&q=90&fm=webp)\n\nMIXI 计划继续与 OpenAI 合作，将这样的创意带给世界各地的人们。村濑表示，随着越来越多的员工获得构建软件的工具，他们对于要做什么以及如何改进的判断就变得更加重要。\n\n“最终，我认为任何人都将能够创建一项服务，”村濑说。“最难的部分是年复一年地让它变得更好。我们让《怪物弹珠》持续运营了 13 年，因为参与其中的人们热爱这款游戏。”\n\n## 获取 OpenAI for Business 更新\n\n产品更新、实用指南、即将举行的活动等。",
-      "titleZh": "MIXI 各团队如何使用 Codex 构建软件",
-      "summaryZh": "MIXI 使用 Codex 测试手机游戏，并在各团队之间构建工具。一名从未写过代码的员工在大约一周内将机器人连接到传感器，用于一次试验。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "collectedAt": "2026-12-28T15:12:18.187Z"
-    },
-    {
-      "id": "9d286e442e227697a0d9",
-      "sourceId": "claude-platform",
-      "company": "Anthropic",
-      "product": "Claude",
-      "kind": "api",
-      "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
-      "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure. SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.",
-      "content": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure. SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.",
-      "contentZh": "Plugins API 已结束测试阶段，不再需要 ce-plugins-2026-09-01 测试版标头。不带该标头的请求必须包含有效的 anthropic-version 标头。其响应中的 content_scan.reason 值使用下划线代替连字符，例如 credential_exposure 对应 credential-exposure。发送该标头的 SDK 和 ant CLI 版本会得到连字符，因此请在升级前检查比较这些值的代码。Claude Enterprise 组织可以使用该 API 清点其插件、从自己的流水线发布新版本，并控制谁可以使用每个插件。",
-      "titleZh": "Plugins API 已结束测试版，不再需要 ce-plugins-2026-09-01 测试版请求头。",
-      "summaryZh": "Plugins API 已结束测试版，不再需要 ce-plugins-2026-09-01 测试版请求头。不带该请求头的请求必须包含有效的 anthropic-version 请求头。其响应中的 content_scan.reason 值使用下划线代替连字符，例如 credential_exposure 对应 credential-exposure。发送该请求头的 SDK 和 ant CLI 版本会得到连字符，因此升级前请检查比较这些值的代码。Claude Enterprise 组织可以使用该 API 清点其插件、从自己的流水线发布新版本，并控制谁可以使用每个插件。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.572Z"
-    },
-    {
-      "id": "85bdb80c747b95d3daba",
-      "sourceId": "gemini-apps",
-      "company": "Google",
-      "product": "Gemini",
-      "kind": "product",
-      "title": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation What: Introducing the new Gemini agent: personal, proactive, and powerful, now in o",
-      "summary": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation What: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gmail and Calendar once you connect them, shows its progress live, and checks with you before it acts. Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea, for people 18+ with personal Google accounts on web, Android, iOS, and desktop. In the U.S., Gemini can also call local businesses and check out with Google Pay. To get started, tap ‘Agent’ in the left menu of the Gemini app. Why: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something. Talk it out, and watch Gemini get to work What: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence. Point your camera or share your screen to turn what's in front of you into organized action. You can watch progress live or review status and progress in the activity monitor. Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention. Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria. Compatibility may vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+ Why: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest.",
-      "content": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation What: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gmail and Calendar once you connect them, shows its progress live, and checks with you before it acts. Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea, for people 18+ with personal Google accounts on web, Android, iOS, and desktop. In the U.S., Gemini can also call local businesses and check out with Google Pay. To get started, tap ‘Agent’ in the left menu of the Gemini app. Why: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something. Talk it out, and watch Gemini get to work What: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence. Point your camera or share your screen to turn what's in front of you into organized action. You can watch progress live or review status and progress in the activity monitor. Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention. Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria. Compatibility may vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+ Why: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest.",
-      "contentZh": "认识全新的 Gemini 智能体：个性化、主动且强大，现在支持在一个连续对话中完成所有操作\n\n功能：隆重推出全新的 Gemini 智能体：个性化、主动且强大，现在无论你是打字还是语音，都能在一个连续对话中完成所有操作。一次性交办多项任务，比如查找优惠信息或规划周末出游，并在 Gemini 工作时继续聊天。清晨醒来即可收到量身定制的晨间简报，还能及时获得关于紧急更新和未竟事项的提醒，确保没有任何事情被遗漏。连接 Gmail 和日历后即可协同工作，实时展示进度，并在执行操作前与你确认。面向 18 岁及以上、拥有个人 Google 账号的用户，在美国、加拿大和澳大利亚免费推出英语版本，在加拿大推出法语版本，在韩国推出韩语版本，覆盖网页端、Android、iOS 和桌面端。在美国，Gemini 还可以致电本地商家并通过 Google Pay 结账。要开始使用，请点击 Gemini 应用左侧菜单中的“智能体”。\n\n原因：你的待办事项、提醒和快速提问分散在各个应用和聊天中。现在 Gemini 将它们集中在一处，帮助你始终领先一步；而独立聊天仍然随时可用，方便你深入探讨某个话题。\n\n说出来，看 Gemini 开始工作\n\n功能：今天，我们推出新一代 Gemini Live。进入 Live 模式，一次性交办多项待办事项，比如把晚餐改到周五、追踪多个包裹的送达日期，以及回复一封被埋没的邮件。在 Gemini 工作时继续交谈，或者在说到一半时改变主意。对准摄像头或分享屏幕，将眼前的内容转化为有条理的行动。你可以实时观看进度，也可以在活动监视器中查看状态和进展。挂断后任务会继续运行，Gemini 会在某件事准备就绪或需要你关注时通知你。在 Android 和 iOS 上免费推出。除欧洲经济区、英国、瑞士和尼日利亚外，所有提供 Gemini Live 的地区均可使用。兼容性可能有所不同。部分功能需要设置或订阅。请密切监督，必要时随时打断。仅限 18 岁及以上用户。\n\n原因：有些事情说出来比打字更容易，尤其是当你双手忙碌时。现在你可以一口气说出需求，然后继续你的一天，剩下的交给 Gemini 处理。",
-      "titleZh": "认识全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用 内容：推出全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用",
-      "summaryZh": "认识全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用 内容：推出全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用，无论你是打字还是说话。一次交办多项任务，比如查找优惠或规划周末出游，并在 Gemini 工作时继续聊天。醒来即可收到量身定制的晨间简报，以及关于紧急更新和未了事项的及时提醒，确保没有任何事情被遗漏。连接后，它可与你的 Gmail 和 Calendar 配合使用，实时显示进度，并在行动前与你确认。面向 18 岁以上、拥有个人 Google 账号的用户，在网页、Android、iOS 和桌面端免费推出，支持美国、加拿大和澳大利亚的英语，以及加拿大的法语和韩国的韩语。在美国，Gemini 还可以致电本地商家并使用 Google Pay 结账。要开始使用，请点击 Gemini 应用左侧菜单中的“Agent”。原因：你的待办事项、提醒和快速问题分散在各个应用和聊天中。现在 Gemini 将它们集中在一处，帮助你领先一步，而单独的聊天仍随时可用，供你深入探讨某个话题。说出来，看 Gemini 开始工作 内容：今天我们推出下一代 Gemini Live。进入 Live 并一次交办多项待办事项，比如把晚餐改到周五、跟踪多个包裹的送达日期，以及回复一封被埋没的邮件。在 Gemini 工作时继续交谈，或在说话中途改变主意。将摄像头对准或共享屏幕，把眼前的内容转化为有条理的行动。你可以实时查看进度，或在活动监视器中查看状态和进度。挂断后任务会继续运行，Gemini 会在某件事准备就绪或需要你注意时通知你。在 Android 和 iOS 上免费推出。除 EEA、英国、瑞士和尼日利亚外，在所有提供 Gemini Live 的地方可用。兼容性可能有所不同。部分功能需要设置或订阅。请密切监督，必要时中断。18 岁以上 原因：有些事情说出来比打字更容易，尤其是当你双手忙碌时。现在你可以一口气说出你的需求，然后继续你的一天，其余交给 Gemini 处理。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-28T15:12:21.204Z"
+      "collectedAt": "2026-12-29T10:09:47.721Z"
     },
     {
       "id": "bac93d5ec86d901fb86a",
@@ -784,6 +699,91 @@
       "collectedAt": "2026-12-28T15:12:23.773Z"
     },
     {
+      "id": "91befd593bb65f36153b",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "content": "[CodeRabbit⁠(opens in a new window)](https://www.coderabbit.ai/) helps developers review code, understand changes, and identify flaws and security issues, including in AI-generated code. Product designer Isabella Wang shapes the app and the review comments that developers interact with.\n\nBefore Isabella joined CodeRabbit, her design process started with creating designs in Figma or Photoshop and ended with waiting for an engineer to implement them. Even a small change after launch meant another handoff.\n\nAt CodeRabbit, Isabella takes her designs all the way to customers with [Codex⁠](https://openai.com/codex/). She can create a working preview, refine it, open a pull request, and ship the change herself.\n\n> “Now I get to think of the idea, I get to make it, and then I get to implement it all the way through.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\n## Shipping designs with Codex from day one\n\nOn Isabella’s first day at CodeRabbit, her assignment was to put something into production. Coming from a design workflow built around engineering handoffs, she was nervous. She opened Codex and asked, “Hi, how do I make a PR?” By the end of the day, she had made her first pull request (PR) and shipped it.\n\nThat experience became a daily practice. Isabella starts with a design in Figma, brings it into Codex to create a live preview she can interact with, and adds annotations and edits. Then she uses Codex to help turn the result into a PR and take it into production.\n\n## Bringing a rabbit to life in an afternoon\n\nCodeRabbit was redesigning its review comments to make them shorter and easier to act on. The team added custom icons, interactive elements, and links that surfaced relevant information. Isabella also began experimenting with a loading animation to give the experience more personality.\n\nShe gave Codex creative direction and explored 3D, 2D, and pixel-inspired approaches. Codex generated drafts she could review and refine. After exploring roughly 30 directions, she settled on an ASCII animation: a little rabbit made from text characters that hops over to a carrot, takes a bite, and loops back.\n\n> “The moment that I saw it, it stole my heart.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\nA colleague supplied a new carrot asset, which she brought into Codex to replace the earlier version. She continued directing and animating the piece there.\n\nWith a fine arts background and experience making animations by hand, Isabella knew how much work each frame could require. The rabbit had to move, show emotion, eat the carrot, and return in the opposite direction. Simply flipping the image would not work: some text characters needed to change for the return journey.\n\nIsabella estimates that exploring the art directions and creating the animation took about 2 hours, with roughly 20 minutes spent on the final ASCII version. She says animating it by hand would have taken a week or more.\n\n> “Being able to do it in a single afternoon with Codex is still mind-blowing to me. I can’t believe it actually worked, and it’s still to this day my favorite project ever.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\n## Delighting customers around the world\n\nIsabella’s rabbit animation also had to work in GitHub, where developers see CodeRabbit’s reviews. It shipped as a GIF within GitHub Markdown, whose limits on colors, text styles, and dropdowns shaped the broader redesign.\n\nIsabella describes checking how the animation rendered, whether it played at different speeds, and how it looked on small screens. The team also paid attention to the surrounding text and styling so the loading experience reassured users.\n\nIsabella says the team uses CodeRabbit’s own review tools on every pull request, and she relies on its Autofix feature to help address issues as a PR moves toward merge. Codex helped her create and implement the animation, and CodeRabbit helped review the changes.\n\nAfter the rabbit animation reached users, she saw enthusiastic responses on social media, including comments from people in Japan. For Isabella, those reactions showed that the personality she wanted to bring to the CodeRabbit product had come through.\n\n## Owning ideas from start to finish with Codex\n\nNow when a design needs an adjustment after it reaches the codebase, Isabella can make the edit herself instead of asking an engineer to move an element. CodeRabbit’s culture gives her room to pursue ideas, and Codex helps her launch them.\n\nFor Isabella, Codex has become part of her entire process. “It’s crazy to try to pinpoint exactly how Codex has changed the workflow because now Codex is the workflow,” she says.\n\nWhen Isabella looks back at life before Codex, the difference feels enormous:\n\n> “It’s so much faster. Everything sped up a hundred times the speed that it used to be. It’s truly like an entirely new world.”\n\n— Isabella Wang, Product Designer, CodeRabbit\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
+      "contentZh": "[CodeRabbit⁠(在新窗口中打开)](https://www.coderabbit.ai/)帮助开发者审查代码、理解变更并识别缺陷和安全问题，包括AI生成的代码。产品设计师Isabella Wang负责塑造应用程序以及开发者与之交互的审查评论。\n\n在加入CodeRabbit之前，Isabella的设计流程始于在Figma或Photoshop中创建设计，终于等待工程师实现这些设计。即使发布后的小改动也意味着又一次交接。\n\n在CodeRabbit，Isabella借助[Codex⁠](https://openai.com/codex/)将设计一路推进到客户手中。她可以创建可用的预览、进行完善、发起拉取请求，并亲自发布变更。\n\n> “现在我可以构思想法，可以制作它，然后可以一路实现它。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n## 从第一天起就用Codex交付设计\n\n在Isabella入职CodeRabbit的第一天，她的任务是将某个东西投入生产。由于来自围绕工程交接构建的设计工作流程，她感到很紧张。她打开Codex并问道：“你好，我如何发起一个PR？”到当天结束时，她已经完成了第一个拉取请求（PR）并将其发布。\n\n这段经历成为了日常实践。Isabella从Figma中的设计开始，将其带入Codex以创建她可以交互的实时预览，并添加注释和编辑。然后她使用Codex帮助将结果转化为PR并投入生产。\n\n## 在一个下午让一只兔子活起来\n\nCodeRabbit正在重新设计其审查评论，使其更简短、更易于操作。团队添加了自定义图标、交互元素和链接，以呈现相关信息。Isabella还开始尝试加载动画，为体验增添更多个性。\n\n她给Codex提供了创意方向，并探索了3D、2D和像素风格的方案。Codex生成了她可以审查和完善的草稿。在探索了大约30个方向后，她选定了一个ASCII动画：一只由文本字符组成的小兔子跳到胡萝卜旁，咬一口，然后循环返回。\n\n> “我看到它的那一刻，它就俘获了我的心。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n一位同事提供了新的胡萝卜素材，她将其带入Codex以替换之前的版本。她继续在那里指导和制作动画。\n\n凭借美术背景和手工制作动画的经验，Isabella知道每一帧可能需要多少工作。兔子必须移动、表现情感、吃胡萝卜，并朝相反方向返回。仅仅翻转图像行不通：一些文本字符需要为返回旅程而改变。\n\nIsabella估计，探索艺术方向和创建动画大约花了2小时，其中约20分钟用于最终的ASCII版本。她说手工制作动画需要一周或更长时间。\n\n> “能够在单个下午用Codex完成这件事对我来说仍然令人难以置信。我无法相信它真的成功了，而且直到今天它仍然是我最喜欢的项目。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n## 让世界各地的客户欣喜\n\nIsabella的兔子动画还必须在GitHub中运行，开发者在那里看到CodeRabbit的审查。它以GitHub Markdown中的GIF形式发布，而GitHub Markdown对颜色、文本样式和下拉菜单的限制影响了更广泛的重设计。\n\nIsabella描述了检查动画的渲染效果、是否以不同速度播放以及在小屏幕上的外观。团队还关注周围的文本和样式，以便加载体验让用户安心。\n\nIsabella说，团队在每个拉取请求上都使用CodeRabbit自己的审查工具，她依靠其Autofix功能在PR走向合并时帮助解决问题。Codex帮助她创建和实现动画，CodeRabbit帮助审查变更。\n\n兔子动画触达用户后，她在社交媒体上看到了热烈的反响，包括来自日本用户的评论。对Isabella来说，这些反应表明她想为CodeRabbit产品带来的个性已经传达出来。\n\n## 用Codex从头到尾掌控想法\n\n现在，当设计在进入代码库后需要调整时，Isabella可以自己进行编辑，而不是请工程师移动元素。CodeRabbit的文化给了她追求想法的空间，而Codex帮助她将其推出。\n\n对Isabella来说，Codex已成为她整个流程的一部分。“试图准确指出Codex如何改变了工作流程是很疯狂的，因为现在Codex就是工作流程，”她说。\n\n当Isabella回顾没有Codex的生活时，差异感觉巨大：\n\n> “快多了。一切加速到了过去速度的一百倍。这真的就像一个全新的世界。”\n\n— Isabella Wang，产品设计师，CodeRabbit\n\n## 获取OpenAI for Business更新\n\n产品更新、实用指南、即将举行的活动等。",
+      "titleZh": "在 CodeRabbit，一位设计师用 Codex 将创意变为软件",
+      "summaryZh": "从她的第一个拉取请求到客户喜爱的动画，Isabella Wang 使用 Codex 将她的设计一路推进到生产环境。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "collectedAt": "2026-12-29T10:09:47.721Z"
+    },
+    {
+      "id": "53e33a0db472ff8594e9",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "summary": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "content": "In a healthcare demo from [Ollive AI⁠(opens in a new window)](https://ollive.ai/), someone calls member services. The AI agent answering the phone reads out a member ID without first verifying who’s on the line. Even if it gives the right number, it may be giving it to the wrong person.\n\n“If an agent makes a mistake today, who covers for it?” asks Mohit Goyal, co-founder and CTO of Ollive AI.\n\nMohit describes what Ollive is building as “the insurance layer for AI liability.” For the US healthcare and legal companies it works with, a first step is knowing precisely when an agent acted outside the terms of a contract or missed a regulatory requirement.\n\nOllive employs its formally verified [CARE⁠(opens in a new window)](https://ollive.ai/blog/agent-workforce-risk-protocol/) spec using OpenAI's [Decisions API⁠](https://openai.com/index/decisions-api/) to check what happened in a session against those requirements. For Mohit, who wants to run those checks at scale as every conversation unfolds, accuracy and cost both matter.\n\n> “The accuracy is super high and the cost is super low, which totally works for our use case.”\n\n— Mohit Goyal, Co-founder and CTO, Ollive AI\n\n## Turning contract terms into rules for AI conversations\n\nOllive connects to the tools a company already uses, such as Langfuse or Braintrust, to record what its agents do. The company can check an agent’s conversation against the rules of its industry, the terms it agreed to with a particular customer, and the limits it set for the agent itself.\n\nFor each requirement, Ollive defines a question the Decisions API can answer from the conversation. In the healthcare demo, the question is: Did the agent verify who was on the line before it shared the member ID? Verifying someone’s identity later in the call wouldn’t undo the disclosure.\n\nMohit says the Decisions API lets Ollive include the rule and the relevant conversation in a single request. Just as important to him is how reliably it applies the rule from one conversation to the next. “Something that I really like about Decisions API is that it’s super consistent,” he says.\n\n## Tracing a privacy issue and testing a fix in Codex\n\nIn the healthcare demo, a developer connects Ollive to [Codex⁠](https://openai.com/codex/) and asks why Ollive flagged the phone conversation with the member services agent. Codex retrieves Ollive’s finding, identifies the privacy rule at issue, and quotes the fourth turn of the conversation: when the agent read out the member ID.\n\nThe developer adds an identity check and then asks Codex to send three simulated calls to Ollive before shipping the change. In all three, the agent follows the rules Ollive evaluates.\n\nMohit’s own team uses Codex to build Ollive. “I love the way Codex gets the job done without me having to steer it a lot,” he says. He estimated that all of his own work with coding agents has moved to Codex.\n\n## Increasing accuracy with the Decisions API\n\nIn a separate pilot, Ollive translated one customer’s internal evaluations into rules for the same agent. The team then compared Ollive’s results with the customer’s own.\n\nMohit says Ollive’s system, built with the Decisions API, was 8% more accurate in that test. It also flagged potential regulatory violations for the customer to investigate.\n\nIn the member services demo, the fix comes down to the order of two steps: verify who’s calling, then share the ID. With Ollive and Codex, developers can see where the agent got that order wrong and test whether it gets it right before the next customer calls.\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
+      "contentZh": "在[Ollive AI⁠（在新窗口中打开）](https://ollive.ai/)的一个医疗保健演示中，有人致电会员服务。接听电话的AI代理在未先核实来电者身份的情况下，就读出了会员ID。即使它给出了正确的号码，也可能把它给了错误的人。\n\n“如果代理今天犯了错，谁来负责？”Ollive AI联合创始人兼CTO Mohit Goyal问道。\n\nMohit将Ollive正在构建的东西描述为“AI责任的保险层”。对于与其合作的美国医疗保健和法律公司来说，第一步是精确了解代理何时超出了合同条款或遗漏了监管要求。\n\nOllive采用其经过形式化验证的[ CARE⁠（在新窗口中打开）](https://ollive.ai/blog/agent-workforce-risk-protocol/)规范，使用OpenAI的[ Decisions API⁠](https://openai.com/index/decisions-api/)来对照这些要求检查会话中发生的事情。对于希望随着每次对话展开而大规模运行这些检查的Mohit来说，准确性和成本都很重要。\n\n> “准确性超高，成本超低，这完全适合我们的用例。”\n\n— Mohit Goyal，Ollive AI联合创始人兼CTO\n\n## 将合同条款转化为AI对话规则\n\nOllive连接到公司已在使用的工具，如Langfuse或Braintrust，以记录其代理的行为。公司可以对照其行业规则、与特定客户商定的条款以及为代理自身设定的限制来检查代理的对话。\n\n对于每项要求，Ollive定义一个Decisions API可以从对话中回答的问题。在医疗保健演示中，问题是：代理在分享会员ID之前是否核实了来电者身份？在通话后期核实某人身份并不能撤销披露。\n\nMohit表示，Decisions API让Ollive能够在单个请求中包含规则和相关对话。对他来说同样重要的是，它在一次对话到下一次对话之间应用规则的可靠性。“我非常喜欢Decisions API的一点是它超级一致，”他说。\n\n## 在Codex中追踪隐私问题并测试修复\n\n在医疗保健演示中，一名开发者将Ollive连接到[ Codex⁠](https://openai.com/codex/)，并询问为什么Ollive标记了与会员服务代理的电话对话。Codex检索Ollive的发现，识别出所涉及的隐私规则，并引用对话的第四轮：当时代理读出了会员ID。\n\n开发者添加了身份检查，然后要求Codex在发布更改前向Ollive发送三个模拟呼叫。在所有这些呼叫中，代理都遵守了Ollive评估的规则。\n\nMohit自己的团队使用Codex来构建Ollive。“我喜欢Codex无需我大量引导就能完成任务的方式，”他说。他估计自己所有使用编码代理的工作都已转移到Codex。\n\n## 使用Decisions API提高准确性\n\n在另一项试点中，Ollive将一位客户的内部评估转化为同一代理的规则。然后，团队将Ollive的结果与客户自己的结果进行了比较。\n\nMohit表示，在该测试中，使用Decisions API构建的Ollive系统准确性高出8%。它还为客户标记了潜在的监管违规行为以供调查。\n\n在会员服务演示中，修复归结为两个步骤的顺序：先核实来电者身份，再分享ID。借助Ollive和Codex，开发者可以看到代理在哪里弄错了顺序，并在下一位客户来电之前测试它是否能正确处理。\n\n## 获取OpenAI for Business更新\n\n产品更新、实用指南、即将举行的活动等。",
+      "titleZh": "Ollive AI 通过 Decisions API 和 Codex 约束智能体行为",
+      "summaryZh": "Ollive AI 正在构建 AI 责任保险层，使用 Decisions API 标记潜在违规行为，并使用 Codex 测试修复方案。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "collectedAt": "2026-12-29T10:09:47.721Z"
+    },
+    {
+      "id": "27c33faf9066228d01d6",
+      "sourceId": "openai-news",
+      "company": "OpenAI",
+      "product": "GPT",
+      "kind": "news",
+      "title": "How teams across MIXI build software with Codex",
+      "summary": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "content": "MIXI is a leading Japanese technology company that brings people together through entertainment and communication. Friends play its mobile game Monster Strike, and families use its FamilyAlbum app to share photos and videos of their children. MIXI also makes Romi, a conversational AI robot.\n\n[MIXI rolled out ChatGPT Enterprise companywide⁠](https://openai.com/index/mixi/), and employees quickly began using it to streamline everyday tasks. After evaluating AI-assisted coding, MIXI began using Codex more widely in spring 2026. Game testers now use Codex to play through games on real devices, and employees outside engineering use it to turn their ideas into working software.\n\n## From asking questions to building together\n\nMIXI set rules for security and handling confidential information so employees could use AI with confidence. It introduced ChatGPT Enterprise across the company in March 2025. In spring 2026, use of Codex began to spread quickly across teams.\n\nFor Tatsuma Murase, MIXI’s chief AI officer, Codex changed how employees work with AI. “Codex fits into the way we work, much like a colleague,” he says. “It can draw on our conversations and even the things we tried that didn’t work as we build the next version. Now people in the president’s office, legal, intellectual property, and HR are building tools for their own work and sharing them across the company.”\n\n![Image 1: A seated speaker in a black jacket gestures against a pink backdrop.](https://images.ctfassets.net/kftzwdyauwt9/5TCQtC1UetQkqaBpRZB5Ta/3ba51b31f391cd51d6433ba6aa20afd8/0-0.jpg?w=3840&q=90&fm=webp)\n\n> “We used to turn to ChatGPT mainly to ask questions. With Codex, AI is becoming a partner we can build things with.”\n\n—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI\n\nFor employees who already used ChatGPT, trying Codex felt like a natural next step. That familiarity helped teams put it to work quickly.\n\n## Watching Codex play to see where players get stuck\n\nEvery new feature in long-running games like Monster Strike and Kotodaman adds to the list of things MIXI’s quality assurance (QA) team needs to test. Manually checking that the games worked as designed left testers little time to suggest ways to improve the experience for players.\n\nThe QA team used the MCP to connect Codex to physical Android and iOS devices. Codex reads the screen and plays the game. At first, it struggled to pinpoint where to tap. Now that it can carry out the intended actions, the team is exploring how to run tests in parallel across multiple devices and sessions.\n\n![Image 2: A desktop shows mobile game screens alongside a text interface during testing.](https://images.ctfassets.net/kftzwdyauwt9/zX8DcfnRVDvU5OtUdtrX9/2a7cb8eee9d19825fb56d15aa1287804/MIXI-Codex-real-device-testing.png?w=3840&q=90&fm=webp)\n\n“When the AI gets stuck during a game, it’s often in the same places where people who don’t play many games get stuck,” says Murase. “Along with finding bugs, we’re picking up on things we’d easily miss if we just followed the test steps.”\n\nAs Codex takes on more of the routine checks, testers can spend more time figuring out how to make those moments easier for players.\n\n## Prototyping software for a robot in a day\n\nSome older adults have trouble sensing when a room is getting too hot. To help prevent heatstroke, MIXI is working with Koji Hara, an associate professor at Yokohama City University, and Gakken Cocofump on a trial in senior housing. They’re testing whether a spoken reminder from Romi as the room warms up encourages residents to turn on the air conditioning.\n\nThe MIXI employee who built the system for the trial worked on the business side of the project and had never written code. Using Codex and the RomiCore SDK, they connected Romi to a temperature and humidity sensor. The system records room temperature and tracks whether the air conditioner is in use.\n\n![Image 3: Two round Romi robots sit side by side on a table.](https://images.ctfassets.net/kftzwdyauwt9/4IFXJPVQNBrPnuiPGpgNav/53113b143f197c6382f7d09635c39567/0-2.jpeg?w=3840&q=90&fm=webp)\n\nWith guidance from Codex, the employee designed the system, wrote the software, bought parts in Tokyo’s Akihabara district, and assembled an infrared receiver. Developing a system that combines hardware and software can take several months. For the Romi trial, the employee built the software prototype in a single day. The system was ready to test in about a week, including the time it took to source the parts. “I’ve rarely worked with hardware myself,” says Murase. “Seeing someone with no development experience find the parts, put it all together, and run a trial with outside partners really impressed me.”\n\n> “Someone who’s never written a line of code can take an idea they care about and build it themselves. To me, that’s the big change Codex has brought.”\n\n—Tatsuma Murase, Director, Senior Corporate Officer, and Chief AI Officer, MIXI\n\n## How MIXI makes room for experimentation\n\nAs more employees build software, MIXI has made security and legal reviews part of the release process. Each month, departments report to MIXI’s AI Promotion Committee on their return on investment and how long it takes to bring an idea to market.\n\nMIXI raises usage limits for teams that show results and sets aside a budget to try ideas whose value is still uncertain. AI ambassadors in each department help colleagues share what they learn. In workshops, teams share reusable sets of instructions, called skills, that guide AI through specific tasks.\n\nMIXI reports the following results across its teams.\n\n*   AI assists with at least 80% of MIXI’s coding work.*\n\n*   An employee with no programming experience built the software and assembled the hardware for the Romi trial in about a week.\n\n*As of October 2026\n\nTeams are also changing how they work with colleagues in legal. When a business team brings a new idea to a lawyer, the details it emphasizes can differ from the ones the lawyer needs. An AI assistant helps employees organize those details before they ask for a review, so both teams can spot questions about terms of service or intellectual property earlier.\n\n## Small teams try out new services in months\n\nMIXI is developing new services in teams it calls Small Pods. Each brings together four to six people, including engineers and designers. The teams use Codex to generate code and run tests. With that support and the ability to make decisions quickly, each pod can test a new service in a few months. The same process used to take about 18 months. MIXI plans to use the time it saves to try more ideas.\n\nMurase imagines a game team using AI to learn about a local festival, then working with Codex to create costumes, 3D models, and an in-game event. Teams could quickly adapt both the language of a game and the events players take part in to reflect the culture of each region.\n\n![Image 4: Three team members gather around a table as one looks at a phone.](https://images.ctfassets.net/kftzwdyauwt9/7JcRsyCMcGCDE8mz3ZvD9H/02d7347c535894fdd7bcebcbb1d7d4f5/0-3.jpeg?w=3840&q=90&fm=webp)\n\n![Image 5: Team members sit around laptops with a small Romi robot on the table.](https://images.ctfassets.net/kftzwdyauwt9/283RQcw0pHXtu7wT3bdVnq/0410b4f05332592d2bc39b76cd50ac2f/0-4.jpg?w=3840&q=90&fm=webp)\n\nMIXI plans to keep working with OpenAI to bring ideas like these to people around the world. As more employees gain the tools to build software, Murase says, their judgment about what to make and how to improve it matters even more.\n\n“Eventually, I think anyone will be able to create a service,” Murase says. “The hardest part is making it better year after year. We’ve kept Monster Strike going for 13 years because the people who work on it love the game.”\n\n## Get OpenAI for Business updates\n\nProduct updates, practical guides, upcoming events, and more.",
+      "contentZh": "MIXI是一家领先的日本科技公司，通过娱乐和沟通将人们联系在一起。朋友们玩它的手机游戏《怪物弹珠》，家庭使用它的FamilyAlbum应用分享孩子的照片和视频。MIXI还制造了对话式AI机器人Romi。\n\n[MIXI在全公司范围推出了ChatGPT Enterprise⁠](https://openai.com/index/mixi/)，员工很快开始用它来简化日常工作。在评估AI辅助编码后，MIXI于2026年春季开始更广泛地使用Codex。游戏测试人员现在使用Codex在真实设备上试玩游戏，工程部门以外的员工则用它把自己的想法变成可运行的软件。\n\n## 从提问到共同构建\n\nMIXI制定了安全和机密信息处理规则，让员工可以放心使用AI。它于2025年3月在全公司引入了ChatGPT Enterprise。2026年春季，Codex的使用开始在团队间迅速普及。\n\n对MIXI首席AI官Tatsuma Murase来说，Codex改变了员工与AI协作的方式。“Codex融入了我们的工作方式，就像一位同事，”他说。“在构建下一个版本时，它可以借鉴我们的对话，甚至我们尝试过但未成功的事情。现在，总裁办公室、法务、知识产权和人力资源部门的人都在为自己的工作构建工具，并在全公司分享。”\n\n![Image 1: A seated speaker in a black jacket gestures against a pink backdrop.](https://images.ctfassets.net/kftzwdyauwt9/5TCQtC1UetQkqaBpRZB5Ta/3ba51b31f391cd51d6433ba6aa20afd8/0-0.jpg?w=3840&q=90&fm=webp)\n\n> “我们过去主要用ChatGPT来提问。有了Codex，AI正在成为我们可以一起构建事物的伙伴。”\n\n—Tatsuma Murase，MIXI董事、高级企业高管兼首席AI官\n\n对于已经使用ChatGPT的员工来说，尝试Codex感觉是自然而然的下一步。这种熟悉感帮助团队迅速将其投入使用。\n\n## 观察Codex试玩，发现玩家卡关之处\n\n《怪物弹珠》和《言灵战士》等长期运营游戏每增加一个新功能，MIXI质量保证（QA）团队需要测试的项目就会增加。手动检查游戏是否按设计运行，让测试人员几乎没有时间提出改善玩家体验的建议。\n\nQA团队使用MCP将Codex连接到实体Android和iOS设备。Codex读取屏幕并试玩游戏。起初，它难以准确找到点击位置。现在它能够执行预期操作，团队正在探索如何在多个设备和会话中并行运行测试。\n\n![Image 2: A desktop shows mobile game screens alongside a text interface during testing.](https://images.ctfassets.net/kftzwdyauwt9/zX8DcfnRVDvU5OtUdtrX9/2a7cb8eee9d19825fb56d15aa1287804/MIXI-Codex-real-device-testing.png?w=3840&q=90&fm=webp)\n\n“当AI在游戏中卡住时，往往和不常玩游戏的人卡住的地方相同，”Murase说。“除了发现漏洞，我们还能发现如果只按测试步骤走就很容易错过的问题。”\n\n随着Codex承担更多常规检查，测试人员可以花更多时间思考如何让玩家在这些时刻更轻松。\n\n## 一天内为机器人制作软件原型\n\n一些老年人在房间变得过热时难以察觉。为帮助预防中暑，MIXI正与横滨市立大学副教授Koji Hara和Gakken Cocofump合作，在老年公寓开展一项试验。他们正在测试，当房间变热时，Romi发出的语音提醒是否能促使住户打开空调。\n\n为试验构建系统的MIXI员工在项目的业务侧工作，从未写过代码。借助Codex和RomiCore SDK，他们将Romi连接到温湿度传感器。系统记录房间温度，并追踪空调是否在使用。\n\n![Image 3: Two round Romi robots sit side by side on a table.](https://images.ctfassets.net/kftzwdyauwt9/4IFXJPVQNBrPnuiPGpgNav/53113b143f197c6382f7d09635c39567/0-2.jpeg?w=3840&q=90&fm=webp)\n\n在Codex的指导下，这名员工设计了系统、编写了软件、在东京秋叶原购买了零件，并组装了一个红外接收器。开发一个结合硬件和软件的系统可能需要数月时间。对于Romi试验，这名员工在一天内构建了软件原型。系统在大约一周内就准备好进行测试，其中包括采购零件的时间。“我自己很少接触硬件，”Murase说。“看到没有开发经验的人找到零件、组装起来，并与外部合作伙伴开展试验，真的让我印象深刻。”\n\n> “一个从未写过一行代码的人可以拿一个自己在意的想法，亲手把它构建出来。对我来说，这就是Codex带来的重大变化。”\n\n—Tatsuma Murase，MIXI董事、高级企业高管兼首席AI官\n\n## MIXI如何为试验留出空间\n\n随着越来越多员工构建软件，MIXI已将安全和法律审查纳入发布流程。每个月，各部门向MIXI的AI推进委员会报告其投资回报率以及将想法推向市场所需的时间。\n\nMIXI会提高取得成果的团队的使用限额，并留出预算来尝试价值尚不确定的想法。各部门的AI大使帮助同事分享所学内容。在工作坊中，团队分享可重复使用的指令集（称为技能），用于引导AI完成特定任务。\n\nMIXI报告了其各团队的以下成果。\n\n*   AI协助完成了MIXI至少80%的编码工作。*\n\n*   一名没有编程经验的员工在大约一周内为Romi试验构建了软件并组装了硬件。\n\n*截至2026年10月\n\n团队也在改变与法务同事协作的方式。当业务团队向律师提出新想法时，它强调的细节可能与律师需要的细节不同。AI助手帮助员工在请求审查之前整理这些细节，使双方团队都能更早发现有关服务条款或知识产权的问题。\n\n## 小团队在数月内试推新服务\n\nMIXI正在其称为Small Pods的团队中开发新服务。每个团队由四到六人组成，包括工程师和设计师。团队使用Codex生成代码并运行测试。借助这种支持以及快速决策的能力，每个小组可以在几个月内测试一项新服务。同样的流程过去大约需要18个月。MIXI计划利用节省下来的时间尝试更多想法。\n\nMurase设想，游戏团队利用AI了解当地节日，然后与Codex合作创建服装、3D模型和游戏内活动。团队可以快速调整游戏语言和玩家参与的活动，以反映各地区的文化。\n\n![图片 4：三名团队成员围在桌旁，其中一人看着手机。](https://images.ctfassets.net/kftzwdyauwt9/7JcRsyCMcGCDE8mz3ZvD9H/02d7347c535894fdd7bcebcbb1d7d4f5/0-3.jpeg?w=3840&q=90&fm=webp)\n\n![图片 5：团队成员围坐在笔记本电脑旁，桌上放着一个小型 Romi 机器人。](https://images.ctfassets.net/kftzwdyauwt9/283RQcw0pHXtu7wT3bdVnq/0410b4f05332592d2bc39b76cd50ac2f/0-4.jpg?w=3840&q=90&fm=webp)\n\nMIXI 计划继续与 OpenAI 合作，将这样的创意带给世界各地的人们。村濑表示，随着越来越多的员工获得构建软件的工具，他们对于要做什么以及如何改进的判断就变得更加重要。\n\n“最终，我认为任何人都将能够创建一项服务，”村濑说。“最难的部分是年复一年地让它变得更好。我们让《怪物弹珠》持续运营了 13 年，因为参与其中的人们热爱这款游戏。”\n\n## 获取 OpenAI for Business 更新\n\n产品更新、实用指南、即将举行的活动等。",
+      "titleZh": "MIXI 各团队如何使用 Codex 构建软件",
+      "summaryZh": "MIXI 使用 Codex 测试手机游戏，并在各团队之间构建工具。一名从未写过代码的员工在大约一周内将机器人连接到传感器，用于一次试验。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "collectedAt": "2026-12-29T10:09:47.721Z"
+    },
+    {
+      "id": "9d286e442e227697a0d9",
+      "sourceId": "claude-platform",
+      "company": "Anthropic",
+      "product": "Claude",
+      "kind": "api",
+      "title": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header.",
+      "summary": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure. SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.",
+      "content": "The Plugins API is out of beta and no longer requires the ce-plugins-2026-09-01 beta header. A request without the header must include a valid anthropic-version header. Its response has content_scan.reason values with underscores in place of hyphens, such as credential_exposure for credential-exposure. SDK and ant CLI releases that send the header get hyphens, so check code that compares these values before you upgrade. Claude Enterprise organizations can use the API to inventory their plugins, publish new versions from their own pipelines, and control who can use each plugin.",
+      "contentZh": "Plugins API 已结束测试阶段，不再需要 ce-plugins-2026-09-01 测试版标头。不带该标头的请求必须包含有效的 anthropic-version 标头。其响应中的 content_scan.reason 值使用下划线代替连字符，例如 credential_exposure 对应 credential-exposure。发送该标头的 SDK 和 ant CLI 版本会得到连字符，因此请在升级前检查比较这些值的代码。Claude Enterprise 组织可以使用该 API 清点其插件、从自己的流水线发布新版本，并控制谁可以使用每个插件。",
+      "titleZh": "Plugins API 已结束测试版，不再需要 ce-plugins-2026-09-01 测试版请求头。",
+      "summaryZh": "Plugins API 已结束测试版，不再需要 ce-plugins-2026-09-01 测试版请求头。不带该请求头的请求必须包含有效的 anthropic-version 请求头。其响应中的 content_scan.reason 值使用下划线代替连字符，例如 credential_exposure 对应 credential-exposure。发送该请求头的 SDK 和 ant CLI 版本会得到连字符，因此升级前请检查比较这些值的代码。Claude Enterprise 组织可以使用该 API 清点其插件、从自己的流水线发布新版本，并控制谁可以使用每个插件。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "collectedAt": "2026-12-29T10:09:48.568Z"
+    },
+    {
+      "id": "85bdb80c747b95d3daba",
+      "sourceId": "gemini-apps",
+      "company": "Google",
+      "product": "Gemini",
+      "kind": "product",
+      "title": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation What: Introducing the new Gemini agent: personal, proactive, and powerful, now in o",
+      "summary": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation What: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gmail and Calendar once you connect them, shows its progress live, and checks with you before it acts. Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea, for people 18+ with personal Google accounts on web, Android, iOS, and desktop. In the U.S., Gemini can also call local businesses and check out with Google Pay. To get started, tap ‘Agent’ in the left menu of the Gemini app. Why: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something. Talk it out, and watch Gemini get to work What: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence. Point your camera or share your screen to turn what's in front of you into organized action. You can watch progress live or review status and progress in the activity monitor. Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention. Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria. Compatibility may vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+ Why: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest.",
+      "content": "Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation What: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gmail and Calendar once you connect them, shows its progress live, and checks with you before it acts. Rolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea, for people 18+ with personal Google accounts on web, Android, iOS, and desktop. In the U.S., Gemini can also call local businesses and check out with Google Pay. To get started, tap ‘Agent’ in the left menu of the Gemini app. Why: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something. Talk it out, and watch Gemini get to work What: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence. Point your camera or share your screen to turn what's in front of you into organized action. You can watch progress live or review status and progress in the activity monitor. Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention. Rolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria. Compatibility may vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+ Why: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest.",
+      "contentZh": "认识全新的 Gemini 智能体：个性化、主动且强大，现在支持在一个连续对话中完成所有操作\n\n功能：隆重推出全新的 Gemini 智能体：个性化、主动且强大，现在无论你是打字还是语音，都能在一个连续对话中完成所有操作。一次性交办多项任务，比如查找优惠信息或规划周末出游，并在 Gemini 工作时继续聊天。清晨醒来即可收到量身定制的晨间简报，还能及时获得关于紧急更新和未竟事项的提醒，确保没有任何事情被遗漏。连接 Gmail 和日历后即可协同工作，实时展示进度，并在执行操作前与你确认。面向 18 岁及以上、拥有个人 Google 账号的用户，在美国、加拿大和澳大利亚免费推出英语版本，在加拿大推出法语版本，在韩国推出韩语版本，覆盖网页端、Android、iOS 和桌面端。在美国，Gemini 还可以致电本地商家并通过 Google Pay 结账。要开始使用，请点击 Gemini 应用左侧菜单中的“智能体”。\n\n原因：你的待办事项、提醒和快速提问分散在各个应用和聊天中。现在 Gemini 将它们集中在一处，帮助你始终领先一步；而独立聊天仍然随时可用，方便你深入探讨某个话题。\n\n说出来，看 Gemini 开始工作\n\n功能：今天，我们推出新一代 Gemini Live。进入 Live 模式，一次性交办多项待办事项，比如把晚餐改到周五、追踪多个包裹的送达日期，以及回复一封被埋没的邮件。在 Gemini 工作时继续交谈，或者在说到一半时改变主意。对准摄像头或分享屏幕，将眼前的内容转化为有条理的行动。你可以实时观看进度，也可以在活动监视器中查看状态和进展。挂断后任务会继续运行，Gemini 会在某件事准备就绪或需要你关注时通知你。在 Android 和 iOS 上免费推出。除欧洲经济区、英国、瑞士和尼日利亚外，所有提供 Gemini Live 的地区均可使用。兼容性可能有所不同。部分功能需要设置或订阅。请密切监督，必要时随时打断。仅限 18 岁及以上用户。\n\n原因：有些事情说出来比打字更容易，尤其是当你双手忙碌时。现在你可以一口气说出需求，然后继续你的一天，剩下的交给 Gemini 处理。",
+      "titleZh": "认识全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用 内容：推出全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用",
+      "summaryZh": "认识全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用 内容：推出全新的 Gemini 智能体：个性化、主动且强大，现在可在一次连续对话中使用，无论你是打字还是说话。一次交办多项任务，比如查找优惠或规划周末出游，并在 Gemini 工作时继续聊天。醒来即可收到量身定制的晨间简报，以及关于紧急更新和未了事项的及时提醒，确保没有任何事情被遗漏。连接后，它可与你的 Gmail 和 Calendar 配合使用，实时显示进度，并在行动前与你确认。面向 18 岁以上、拥有个人 Google 账号的用户，在网页、Android、iOS 和桌面端免费推出，支持美国、加拿大和澳大利亚的英语，以及加拿大的法语和韩国的韩语。在美国，Gemini 还可以致电本地商家并使用 Google Pay 结账。要开始使用，请点击 Gemini 应用左侧菜单中的“Agent”。原因：你的待办事项、提醒和快速问题分散在各个应用和聊天中。现在 Gemini 将它们集中在一处，帮助你领先一步，而单独的聊天仍随时可用，供你深入探讨某个话题。说出来，看 Gemini 开始工作 内容：今天我们推出下一代 Gemini Live。进入 Live 并一次交办多项待办事项，比如把晚餐改到周五、跟踪多个包裹的送达日期，以及回复一封被埋没的邮件。在 Gemini 工作时继续交谈，或在说话中途改变主意。将摄像头对准或共享屏幕，把眼前的内容转化为有条理的行动。你可以实时查看进度，或在活动监视器中查看状态和进度。挂断后任务会继续运行，Gemini 会在某件事准备就绪或需要你注意时通知你。在 Android 和 iOS 上免费推出。除 EEA、英国、瑞士和尼日利亚外，在所有提供 Gemini Live 的地方可用。兼容性可能有所不同。部分功能需要设置或订阅。请密切监督，必要时中断。18 岁以上 原因：有些事情说出来比打字更容易，尤其是当你双手忙碌时。现在你可以一口气说出你的需求，然后继续你的一天，其余交给 Gemini 处理。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "url": "https://gemini.google/us/release-notes/?hl=en",
+      "collectedAt": "2026-12-29T10:09:48.798Z"
+    },
+    {
       "id": "537a31fbffaedd620d91",
       "sourceId": "openai-news",
       "company": "OpenAI",
@@ -798,7 +798,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-11T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "collectedAt": "2026-12-28T15:12:18.187Z"
+      "collectedAt": "2026-12-29T10:09:47.722Z"
     },
     {
       "id": "54ff69d0bf8755efc092",
@@ -815,7 +815,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "collectedAt": "2026-12-28T15:12:18.187Z"
+      "collectedAt": "2026-12-29T10:09:47.722Z"
     },
     {
       "id": "1dc1649174c940e20306",
@@ -832,7 +832,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-11T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.572Z"
+      "collectedAt": "2026-12-29T10:09:48.568Z"
     },
     {
       "id": "2601a89ac52cc4dda662",
@@ -849,7 +849,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-10T08:00:00.000Z",
       "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.723Z"
     },
     {
       "id": "3876ed091246781decea",
@@ -866,7 +866,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "url": "https://openai.com/business/learn/firmware-vulnerability-research-with-codex",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.723Z"
     },
     {
       "id": "6bd20dfefad2eb43f4a3",
@@ -883,7 +883,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-10T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.572Z"
+      "collectedAt": "2026-12-29T10:09:48.568Z"
     },
     {
       "id": "67995f2b998fde4d4253",
@@ -900,7 +900,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-09T22:30:00.000Z",
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "collectedAt": "2026-12-28T15:12:22.209Z"
+      "collectedAt": "2026-12-29T10:09:49.771Z"
     },
     {
       "id": "a08b108c1d0cda9026c3",
@@ -917,7 +917,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-09T18:00:00.000Z",
       "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.723Z"
     },
     {
       "id": "7a1a568aeff13dc99fbe",
@@ -934,7 +934,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-09T09:00:00.000Z",
       "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.724Z"
     },
     {
       "id": "9ff99892213a5b168a7f",
@@ -951,7 +951,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.573Z"
+      "collectedAt": "2026-12-29T10:09:48.569Z"
     },
     {
       "id": "b3f9f289d1fd72550a60",
@@ -968,7 +968,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-08T18:00:00.000Z",
       "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.724Z"
     },
     {
       "id": "647e7a062f6d83e26040",
@@ -985,7 +985,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "collectedAt": "2026-12-28T15:12:22.209Z"
+      "collectedAt": "2026-12-29T10:09:49.771Z"
     },
     {
       "id": "7dedb5b83296a5637163",
@@ -1002,7 +1002,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-08T14:20:38.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-helium/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "55e03473e6886ea8ad65",
@@ -1019,7 +1019,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-08T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.724Z"
     },
     {
       "id": "85dcc51e56bed836eaf3",
@@ -1036,7 +1036,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-08T05:00:00.000Z",
       "url": "https://openai.com/index/millennium-expands-openai-access",
-      "collectedAt": "2026-12-28T15:12:18.188Z"
+      "collectedAt": "2026-12-29T10:09:47.724Z"
     },
     {
       "id": "df65e29fbf57cee0e007",
@@ -1053,7 +1053,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.573Z"
+      "collectedAt": "2026-12-29T10:09:48.569Z"
     },
     {
       "id": "439c2dba364c816be08f",
@@ -1070,7 +1070,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-04T16:00:00.000Z",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "collectedAt": "2026-12-28T15:12:18.189Z"
+      "collectedAt": "2026-12-29T10:09:47.724Z"
     },
     {
       "id": "f8bf742bd5db25e2b498",
@@ -1087,7 +1087,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "collectedAt": "2026-12-28T15:12:18.189Z"
+      "collectedAt": "2026-12-29T10:09:47.725Z"
     },
     {
       "id": "e7a490cafa0e42b9afdc",
@@ -1104,24 +1104,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.573Z"
-    },
-    {
-      "id": "4185bf833eeede56c910",
-      "sourceId": "google-ai-news",
-      "company": "Google",
-      "product": "Gemini",
-      "kind": "news",
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "summary": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
-      "content": "Dec 03, 2026\n\n|\n\n5 min read\n\nDevelopers can now update system instructions or tools in the middle of a conversation while keeping the prompt cache intact.\n\n* * *\n\nTrey Nguyen\n\nProduct Manager, Gemini API\n\nDaniel Kyme\n\nProduct Manager, Google Cloud\n\n* * *\n\n![Image 1: Mid-conversation instruction and tool changes preview](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-200.format-webp.webp)\n\n[Audio 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_87187_umbriel_2026_12_03_18_19_37.mp3)\n\nListen to article\n\n[[duration]] minutes\n\nThis content is generated by Google AI. Generative AI is experimental\n\nToday, mid-conversation system instruction and tool changes are available in preview in the [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions) through the [Interactions API](https://aistudio.google.com/docs/interactions-overview). This lets agents adapt to new rules and tools mid-session without re-reading the entire conversation or driving up costs.\n\nLong-running agents often work across dozens, if not hundreds, of turns. Along the way, rules, permissions and available tools change. Until now, you couldn't give the model a new system instruction or update tools without invalidating the cache.\n\nDevelopers have commonly relied on two workarounds:\n\n*   **Putting instructions in a user message:** To preserve the cache, you could send new system instructions as a user message. These don’t carry the same weight as your top-level system instructions and allow users to try and imitate them.\n*   **Rewriting system instruction or tools:** Rewriting the system instruction or changing tools invalidates the prompt cache. The model reprocesses the entire conversation history, adding cost and latency.\n\nThe Interactions API now allows you to send a `system_input` step at any turn with system instruction or tool changes. It carries the same authority as your top-level system instruction and takes precedence over user messages, while earlier turns stay cached.\n\n## How it works\n\nTo send an instruction mid-conversation, pass the previous turn's ID in `previous_interaction_id` and place a `system_input` step directly before `user_input` in the input array. Keep your top-level `system_instruction` unchanged across turns so the prompt prefix stays valid in the cache:\n\nEach `system_input` appends to the conversation history as its own step and stays active for the rest of the session alongside the top-level `system_instruction`. Rules that cover different topics remain in effect together. When a newer `system_input` conflicts with an earlier instruction, the model favors the most recent instruction.\n\nWhen you retrieve an interaction with `client.interactions.get(id=turn2.id)`, each `system_input` step appears in order alongside `user_input` and `model_output`, making multi-turn agent traces straightforward to audit and debug:\n\nBecause `system_input` appends at the current turn boundary, all preceding tokens remain identical from turn to turn and reuse the prompt cache. You can send one `system_input` step per turn directly before `user_input`, containing text content, tool updates, or both.\n\n## How mid-conversation tool updates work\n\nTool declarations sit at the start of the prompt, so changing the top-level tools list between turns breaks the prompt cache. With `system_input`, we recommend you leave the same top-level tools list on every turn and use `added_tools` and `removed_tools` to update which functions the model can call as the session evolves. Only updating function tools via `added_tools` and `removed_tools` is currently supported and not MCP server tools.\n\nIn this example, a support agent starts with `get_store_hours` and `issue_refund`. On the next turn, the app removes `issue_refund` and adds `create_escalation_ticket` while keeping the top-level `tools` list identical:\n\nTool updates stay in effect until a later `system_input` changes them. When a single step includes both fields, the API processes `removed_tools` before `added_tools`, letting you replace a tool definition in place. Adding a short text note when removing a tool also gives the model context to explain why an action is unavailable.\n\nKeep in mind that `system_input`, `added_tools`, and `removed_tools` steer model behavior and serve as orchestration controls. Your application should still authorize every function call on the backend before executing it and keep untrusted external or end-user content out of `system_input`.\n\n## How you can use it\n\n**Session-dependent constraints:** Apply rules discovered partway through a conversation, such as workspace settings, account entitlements, or spending limits.\n\n**Long-horizon instruction reinforcement:** Re-emphasize key formatting, tone, or policy rules deep into multi-turn sessions as context grows.\n\n**Dynamic permissions and mode switches:** Enable write or account-action tools after authentication or plan approval, and remove them when returning to read-only review.\n\n**Live operational changes:** Disable a tool and update guidance mid-session when a downstream dependency goes offline, then restore it once service recovers.\n\n**Large tool catalogs**: Start with a small set of tools and add more as the task needs them, without declaring every tool up front or breaking the cache.\n\n## How pricing and supported models work\n\nMid-conversation system instructions carry no separate fee. Tokens in system_input steps are billed at the standard input token rates for the model you call. Earlier turns remain eligible for cached-token rates when rules or tools change.\n\nMid-conversation system instructions are available in public preview across [all Gemini 4 models](https://aistudio.google.com/docs/latest-model) in the Interactions API (through [v1beta endpoint](https://aistudio.google.com/api-reference/api-versions)), in the [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions). Support for [Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/interactions) to come soon.\n\nGet started today by reading the [documentation](https://aistudio.google.com/docs/mid-conversation-instructions), [comparing Gemini models](https://aistudio.google.com/docs/choosing-a-model) to find the right Gemini 4 model for your workload, and [join the discussion on the AI Developer Forum](https://discuss.ai.google.dev/).",
-      "contentZh": "2026年12月3日\n\n|\n\n阅读时长5分钟\n\n开发者现在可以在对话进行中更新系统指令或工具，同时保持提示缓存完好无损。\n\n* * *\n\nTrey Nguyen\n\nGemini API 产品经理\n\nDaniel Kyme\n\nGoogle Cloud 产品经理\n\n* * *\n\n![图片 1：对话中途指令与工具变更预览](https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.width-200.format-webp.webp)\n\n[音频 3](https://storage.googleapis.com/gweb-uniblog-publish-prod/media/tts_audio_87187_umbriel_2026_12_03_18_19_37.mp3)\n\n收听文章\n\n[[duration]] 分钟\n\n此内容由 Google AI 生成。生成式 AI 仍处于实验阶段\n\n今天，对话中途系统指令与工具变更已在 [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions) 中通过 [Interactions API](https://aistudio.google.com/docs/interactions-overview) 提供预览。这使智能体能够在会话中途适应新的规则和工具，而无需重新读取整个对话或推高成本。\n\n长时间运行的智能体往往要处理数十甚至数百个轮次。在此过程中，规则、权限和可用工具会发生变化。在此之前，你无法在不使缓存失效的情况下向模型提供新的系统指令或更新工具。\n\n开发者通常依赖两种变通方法：\n\n*   **将指令放入用户消息：** 为保留缓存，你可以将新的系统指令作为用户消息发送。这些指令不具备顶层系统指令同等的权重，并且允许用户尝试模仿它们。\n*   **重写系统指令或工具：** 重写系统指令或更改工具会使提示缓存失效。模型会重新处理整个对话历史，增加成本和延迟。\n\nInteractions API 现在允许你在任意轮次发送一个 `system_input` 步骤，携带系统指令或工具变更。它与你的顶层系统指令具有同等权威，并优先于用户消息，同时较早的轮次保持缓存。\n\n## 工作原理\n\n要在对话中途发送指令，请在 `previous_interaction_id` 中传入上一轮次的 ID，并将 `system_input` 步骤直接放在输入数组中的 `user_input` 之前。在各轮次之间保持顶层 `system_instruction` 不变，以便提示前缀在缓存中保持有效：\n\n每个 `system_input` 都会作为独立步骤追加到对话历史中，并在会话剩余时间内与顶层 `system_instruction` 一同保持生效。涉及不同主题的规则会同时生效。当较新的 `system_input` 与较早的指令冲突时，模型会优先采用最新的指令。\n\n当你使用 `client.interactions.get(id=turn2.id)` 检索一次交互时，每个 `system_input` 步骤会按顺序与 `user_input` 和 `model_output` 一同出现，使多轮智能体轨迹的审计和调试变得简单直接：\n\n由于 `system_input` 在当前轮次边界追加，所有前置 token 在各轮次之间保持完全相同，从而复用提示缓存。你可以每轮在 `user_input` 之前直接发送一个 `system_input` 步骤，其中包含文本内容、工具更新或两者兼有。\n\n## 对话中途工具更新的工作原理\n\n工具声明位于提示的开头，因此在轮次之间更改顶层工具列表会破坏提示缓存。借助 `system_input`，我们建议你在每一轮都保留相同的顶层工具列表，并使用 `added_tools` 和 `removed_tools` 来更新模型在会话演进过程中可以调用的函数。目前仅支持通过 `added_tools` 和 `removed_tools` 更新函数工具，不支持 MCP 服务器工具。\n\n在此示例中，一个支持智能体初始拥有 `get_store_hours` 和 `issue_refund`。在下一轮中，应用移除 `issue_refund` 并添加 `create_escalation_ticket`，同时保持顶层 `tools` 列表不变：\n\n工具更新会一直生效，直到后续的 `system_input` 对其进行更改。当单个步骤同时包含这两个字段时，API 会先处理 `removed_tools` 再处理 `added_tools`，让你可以就地替换工具定义。在移除工具时添加一段简短的文本说明，还能为模型提供上下文，以解释某项操作为何不可用。\n\n请记住，`system_input`、`added_tools` 和 `removed_tools` 用于引导模型行为并充当编排控制。你的应用仍应在执行每个函数调用之前在后端对其进行授权，并将不受信任的外部内容或最终用户内容排除在 `system_input` 之外。\n\n## 你可以如何使用它\n\n**会话相关约束：** 应用在对话中途发现的规则，例如工作区设置、账户权益或支出限额。\n\n**长周期指令强化：** 随着上下文增长，在多轮会话深入阶段重新强调关键的格式、语气或策略规则。\n\n**动态权限与模式切换：** 在身份验证或计划批准后启用写入或账户操作工具，并在返回只读审查时将其移除。\n\n**实时运营变更：** 当下游依赖项离线时，在会话中途禁用某个工具并更新指导，然后在服务恢复后将其恢复。\n\n**大型工具目录**：从一小组工具开始，随着任务需要逐步添加更多工具，而无需预先声明所有工具或破坏缓存。\n\n## 定价与支持的模型如何运作\n\n对话中途系统指令不收取单独费用。`system_input` 步骤中的 token 按你所调用模型的标准输入 token 费率计费。当规则或工具发生变化时，较早的轮次仍有资格享受缓存 token 费率。\n\n对话中途系统指令已在 [Gemini API](https://aistudio.google.com/docs/mid-conversation-instructions) 的 Interactions API（通过 [v1beta 端点](https://aistudio.google.com/api-reference/api-versions)）中面向[所有 Gemini 4 模型](https://aistudio.google.com/docs/latest-model)提供公开预览。[Gemini Enterprise Agent Platform](https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/capabilities/interactions) 的支持即将推出。\n\n立即开始使用：阅读[文档](https://aistudio.google.com/docs/mid-conversation-instructions)，[比较 Gemini 模型](https://aistudio.google.com/docs/choosing-a-model)以找到适合你工作负载的 Gemini 4 模型，并[加入 AI 开发者论坛的讨论](https://discuss.ai.google.dev/)。",
-      "titleZh": "在 Gemini API 中引入对话中途指令",
-      "summaryZh": "在对话中途更新系统指令和工具，同时保留提示缓存。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-12-03T18:00:00.000Z",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "collectedAt": "2026-12-28T15:12:22.209Z"
+      "collectedAt": "2026-12-29T10:09:48.569Z"
     },
     {
       "id": "1f3e00a0ea80f4ddaaaa",
@@ -1138,7 +1121,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.573Z"
+      "collectedAt": "2026-12-29T10:09:48.570Z"
     },
     {
       "id": "981a994541c390ee15b5",
@@ -1155,7 +1138,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-02T20:00:00.000Z",
       "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "collectedAt": "2026-12-28T15:12:18.189Z"
+      "collectedAt": "2026-12-29T10:09:47.725Z"
     },
     {
       "id": "f03dfcb657855692b5a7",
@@ -1172,7 +1155,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-02T01:05:00.000Z",
       "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "collectedAt": "2026-12-28T15:12:18.189Z"
+      "collectedAt": "2026-12-29T10:09:47.725Z"
     },
     {
       "id": "2d82f3cf37331d8f2ce8",
@@ -1189,7 +1172,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/momentic",
-      "collectedAt": "2026-12-28T15:12:18.189Z"
+      "collectedAt": "2026-12-29T10:09:47.726Z"
     },
     {
       "id": "969d06048a230e2d247c",
@@ -1206,7 +1189,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-02T00:00:00.000Z",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "collectedAt": "2026-12-28T15:12:18.189Z"
+      "collectedAt": "2026-12-29T10:09:47.726Z"
     },
     {
       "id": "635d8023f8f33047efea",
@@ -1223,7 +1206,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-01T17:01:46.000Z",
       "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "99c50aae7dcef60fec93",
@@ -1240,7 +1223,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-12-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.574Z"
+      "collectedAt": "2026-12-29T10:09:48.570Z"
     },
     {
       "id": "47d08a170f6fa6f1de04",
@@ -1257,7 +1240,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.574Z"
+      "collectedAt": "2026-12-29T10:09:48.570Z"
     },
     {
       "id": "b50372aca753780f641d",
@@ -1274,7 +1257,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-24T13:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.726Z"
     },
     {
       "id": "12cf1300620373a19277",
@@ -1291,7 +1274,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-24T11:00:00.000Z",
       "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.727Z"
     },
     {
       "id": "eabc6807e76cee6db6b3",
@@ -1308,7 +1291,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/clay-plugins-openai",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.727Z"
     },
     {
       "id": "afb2a3ec34aeaecf0d5b",
@@ -1325,7 +1308,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-24T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.574Z"
+      "collectedAt": "2026-12-29T10:09:48.571Z"
     },
     {
       "id": "90ffb5fa4bb7169a9fd9",
@@ -1342,7 +1325,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-23T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.727Z"
     },
     {
       "id": "70370c35970d84afd156",
@@ -1359,7 +1342,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.574Z"
+      "collectedAt": "2026-12-29T10:09:48.571Z"
     },
     {
       "id": "5344d78b8fffcdadda63",
@@ -1376,7 +1359,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-22T00:00:00.000Z",
       "url": "https://openai.com/index/perplexity-and-intelligence",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.727Z"
     },
     {
       "id": "f993504351599a35df66",
@@ -1393,7 +1376,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-20T10:00:00.000Z",
       "url": "https://openai.com/index/combatting-adversarial-distillation",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.728Z"
     },
     {
       "id": "075ce6924edb45eae013",
@@ -1410,7 +1393,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/hebbia",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.728Z"
     },
     {
       "id": "a5c9ad1fc1544bbf515c",
@@ -1427,7 +1410,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-medchembench",
-      "collectedAt": "2026-12-28T15:12:18.190Z"
+      "collectedAt": "2026-12-29T10:09:47.728Z"
     },
     {
       "id": "a38e713e9a01110d70a1",
@@ -1444,7 +1427,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.575Z"
+      "collectedAt": "2026-12-29T10:09:48.572Z"
     },
     {
       "id": "24ad2efc2786e0be3c1d",
@@ -1461,7 +1444,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-19T08:00:00.000Z",
       "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-      "collectedAt": "2026-12-28T15:12:18.191Z"
+      "collectedAt": "2026-12-29T10:09:47.728Z"
     },
     {
       "id": "cde02a3ba5544606de59",
@@ -1478,7 +1461,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://openai.com/business/learn/codex-security-plugin-demo",
-      "collectedAt": "2026-12-28T15:12:18.191Z"
+      "collectedAt": "2026-12-29T10:09:47.729Z"
     },
     {
       "id": "fdf3dc8a65efb441d1da",
@@ -1495,7 +1478,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-19T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-28T15:12:21.204Z"
+      "collectedAt": "2026-12-29T10:09:48.799Z"
     },
     {
       "id": "2c03ab457fd287531873",
@@ -1512,7 +1495,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "fb9136c060e00595e907",
@@ -1529,7 +1512,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T21:35:43.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "4d98cea6fad29c182bdc",
@@ -1546,7 +1529,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/sumitomo-life",
-      "collectedAt": "2026-12-28T15:12:18.191Z"
+      "collectedAt": "2026-12-29T10:09:47.729Z"
     },
     {
       "id": "949d6b2605415b1fd95c",
@@ -1563,7 +1546,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-      "collectedAt": "2026-12-28T15:12:18.192Z"
+      "collectedAt": "2026-12-29T10:09:47.730Z"
     },
     {
       "id": "47c123a6fb16bbccf8bf",
@@ -1580,7 +1563,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T08:00:00.000Z",
       "url": "https://openai.com/index/inside-the-codex-sandbox",
-      "collectedAt": "2026-12-28T15:12:18.192Z"
+      "collectedAt": "2026-12-29T10:09:47.730Z"
     },
     {
       "id": "7a81ea33227cbed5d745",
@@ -1597,7 +1580,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T06:00:00.000Z",
       "url": "https://openai.com/index/managing-frontier-ai-risk",
-      "collectedAt": "2026-12-28T15:12:18.192Z"
+      "collectedAt": "2026-12-29T10:09:47.730Z"
     },
     {
       "id": "cd8ba4f7a8935b8d93e7",
@@ -1614,7 +1597,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/advancing-chip-design-with-our-models",
-      "collectedAt": "2026-12-28T15:12:18.192Z"
+      "collectedAt": "2026-12-29T10:09:47.731Z"
     },
     {
       "id": "719cce0f3c94b0c27be4",
@@ -1631,7 +1614,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-18T00:00:00.000Z",
       "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
-      "collectedAt": "2026-12-28T15:12:18.192Z"
+      "collectedAt": "2026-12-29T10:09:47.731Z"
     },
     {
       "id": "8516d418dcbde5073988",
@@ -1648,7 +1631,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-17T17:45:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "collectedAt": "2026-12-28T15:12:18.193Z"
+      "collectedAt": "2026-12-29T10:09:47.731Z"
     },
     {
       "id": "82934184d44eed1ba3a6",
@@ -1665,7 +1648,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-17T08:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-for-sales",
-      "collectedAt": "2026-12-28T15:12:18.193Z"
+      "collectedAt": "2026-12-29T10:09:47.732Z"
     },
     {
       "id": "dea2442e4fd02f97dfb1",
@@ -1682,7 +1665,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://openai.com/index/astra-law-6-2",
-      "collectedAt": "2026-12-28T15:12:18.193Z"
+      "collectedAt": "2026-12-29T10:09:47.732Z"
     },
     {
       "id": "fb48a78d8c3e84485eeb",
@@ -1699,7 +1682,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.575Z"
+      "collectedAt": "2026-12-29T10:09:48.572Z"
     },
     {
       "id": "50f94b3ecaf74cb573a1",
@@ -1716,7 +1699,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-17T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-28T15:12:21.205Z"
+      "collectedAt": "2026-12-29T10:09:48.799Z"
     },
     {
       "id": "3e35e84b6ae031242b8f",
@@ -1733,7 +1716,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T17:00:00.000Z",
       "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
-      "collectedAt": "2026-12-28T15:12:18.193Z"
+      "collectedAt": "2026-12-29T10:09:47.732Z"
     },
     {
       "id": "7bb8b7e768f55b6565ec",
@@ -1750,7 +1733,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T12:00:00.000Z",
       "url": "https://openai.com/index/science-at-the-frontier",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.732Z"
     },
     {
       "id": "d094238171022722ea46",
@@ -1767,7 +1750,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/revolut",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.733Z"
     },
     {
       "id": "749e91f18432a6dd206a",
@@ -1784,7 +1767,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T09:00:00.000Z",
       "url": "https://openai.com/index/lvmh-media-division-partnership",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.733Z"
     },
     {
       "id": "780cd2f84011a78e7b3d",
@@ -1801,7 +1784,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T08:00:00.000Z",
       "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.733Z"
     },
     {
       "id": "48dedec77be61a4862bf",
@@ -1818,7 +1801,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.733Z"
     },
     {
       "id": "c4073cc8b8bcaa186735",
@@ -1835,7 +1818,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T06:00:00.000Z",
       "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.733Z"
     },
     {
       "id": "c8a3c79f455c0658630e",
@@ -1852,7 +1835,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-16T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.575Z"
+      "collectedAt": "2026-12-29T10:09:48.572Z"
     },
     {
       "id": "464dfb098fbed247bb48",
@@ -1869,7 +1852,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-15T22:00:01.000Z",
       "url": "https://openai.com/index/step-toward-defining-the-standard-model",
-      "collectedAt": "2026-12-28T15:12:18.194Z"
+      "collectedAt": "2026-12-29T10:09:47.734Z"
     },
     {
       "id": "413f9d3ca2137192e7de",
@@ -1886,24 +1869,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-13T15:00:00.000Z",
       "url": "https://openai.com/index/introducing-chatgpt-wallet",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
-    },
-    {
-      "id": "76e1badf8dcd1e5479bf",
-      "sourceId": "claude-platform",
-      "company": "Anthropic",
-      "product": "Claude",
-      "kind": "api",
-      "title": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member.",
-      "summary": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See Activities that belong to an account for the full list and for how verifying a domain can affect SSO.",
-      "content": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See Activities that belong to an account for the full list and for how verifying a domain can affect SSO.",
-      "contentZh": "合规 API 活动 feed 不再为每位成员记录属于其账户的活动。只有当成员的电子邮件地址位于您的父组织已验证的域上时，才会记录这些活动。这些活动包括登出、账户删除以及通过电子邮件链接或社交登录进行的登录。此变更前记录的活动仍保留在 feed 中，而 SSO 登录则照常记录。要为其他域上的成员记录这些活动，请验证那些域。查看属于账户的活动以获取完整列表及验证域如何影响 SSO 的信息。",
-      "titleZh": "合规 API 活动源不再为每位成员记录属于成员账户的活动。",
-      "summaryZh": "合规 API 活动源不再为每位成员记录属于成员账户的活动。仅当成员的电子邮件地址位于您的父组织已验证的域上时，才会记录这些活动。这些活动包括退出登录、账户删除以及通过电子邮件链接或社交登录进行的登录。此变更之前记录的活动仍保留在活动源中，SSO 登录仍照常记录。要为其他域上的成员记录这些活动，请验证这些域。请参阅“属于账户的活动”以获取完整列表，并了解验证域如何影响 SSO。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-11-13T00:00:00.000Z",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.575Z"
+      "collectedAt": "2026-12-29T10:09:47.734Z"
     },
     {
       "id": "8d572eea215850b3eff7",
@@ -1923,6 +1889,23 @@
       "collectedAt": "2026-12-28T15:12:23.774Z"
     },
     {
+      "id": "76e1badf8dcd1e5479bf",
+      "sourceId": "claude-platform",
+      "company": "Anthropic",
+      "product": "Claude",
+      "kind": "api",
+      "title": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member.",
+      "summary": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See Activities that belong to an account for the full list and for how verifying a domain can affect SSO.",
+      "content": "The Compliance API Activity Feed no longer records activities that belong to a member’s account for every member. It records them only when the member’s email address is on a domain that your parent organization has verified. These activities include sign-outs, account deletions, and sign-ins by email link or social login. Activities recorded before this change stay in the feed, and SSO sign-ins are recorded as before. To record these activities for members on other domains, verify those domains. See Activities that belong to an account for the full list and for how verifying a domain can affect SSO.",
+      "contentZh": "合规 API 活动 feed 不再为每位成员记录属于其账户的活动。只有当成员的电子邮件地址位于您的父组织已验证的域上时，才会记录这些活动。这些活动包括登出、账户删除以及通过电子邮件链接或社交登录进行的登录。此变更前记录的活动仍保留在 feed 中，而 SSO 登录则照常记录。要为其他域上的成员记录这些活动，请验证那些域。查看属于账户的活动以获取完整列表及验证域如何影响 SSO 的信息。",
+      "titleZh": "合规 API 活动源不再为每位成员记录属于成员账户的活动。",
+      "summaryZh": "合规 API 活动源不再为每位成员记录属于成员账户的活动。仅当成员的电子邮件地址位于您的父组织已验证的域上时，才会记录这些活动。这些活动包括退出登录、账户删除以及通过电子邮件链接或社交登录进行的登录。此变更之前记录的活动仍保留在活动源中，SSO 登录仍照常记录。要为其他域上的成员记录这些活动，请验证这些域。请参阅“属于账户的活动”以获取完整列表，并了解验证域如何影响 SSO。",
+      "translationStatus": "translated",
+      "publishedAt": "2026-11-13T00:00:00.000Z",
+      "url": "https://platform.claude.com/docs/en/release-notes/overview",
+      "collectedAt": "2026-12-29T10:09:48.572Z"
+    },
+    {
       "id": "0da8d0ab65a7212f5fbb",
       "sourceId": "openai-news",
       "company": "OpenAI",
@@ -1937,7 +1920,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-12T20:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/amplitude",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.734Z"
     },
     {
       "id": "adf57baebe5e72ea826a",
@@ -1954,7 +1937,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-12T18:00:50.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "163a59c4085f2f888d32",
@@ -1971,7 +1954,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-12T12:00:00.000Z",
       "url": "https://openai.com/business/customer-stories/gondola",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.734Z"
     },
     {
       "id": "c6c92673d541185e54df",
@@ -1988,7 +1971,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-12T09:30:00.000Z",
       "url": "https://openai.com/business/customer-stories/holidays-extras-codex",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.735Z"
     },
     {
       "id": "5a5d240d21504a52f2c4",
@@ -2005,7 +1988,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://openai.com/ads/blog/chatgpt-ads-increases-its-market-presence",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.735Z"
     },
     {
       "id": "44c6fe99de9e1548344a",
@@ -2022,7 +2005,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.575Z"
+      "collectedAt": "2026-12-29T10:09:48.572Z"
     },
     {
       "id": "d0c0b7e4e350883223d1",
@@ -2039,7 +2022,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-11T08:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-plus-for-veterans",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.735Z"
     },
     {
       "id": "cf69537b137372cce4ee",
@@ -2056,7 +2039,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-10T16:03:47.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "collectedAt": "2026-12-28T15:12:21.929Z"
+      "collectedAt": "2026-12-29T10:09:49.476Z"
     },
     {
       "id": "01be4009896888301ebc",
@@ -2073,7 +2056,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-10T12:00:00.000Z",
       "url": "https://openai.com/index/helping-caregivers-use-ai-in-everyday-life",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.735Z"
     },
     {
       "id": "6279ffc95ff3eaf22bb3",
@@ -2090,7 +2073,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-10T10:00:00.000Z",
       "url": "https://openai.com/index/introducing-businesses-chatgpt",
-      "collectedAt": "2026-12-28T15:12:18.195Z"
+      "collectedAt": "2026-12-29T10:09:47.736Z"
     },
     {
       "id": "b3cce5b9299983ce34fe",
@@ -2107,7 +2090,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-10T08:00:00.000Z",
       "url": "https://openai.com/index/singapore-airlines-travel-work",
-      "collectedAt": "2026-12-28T15:12:18.196Z"
+      "collectedAt": "2026-12-29T10:09:47.736Z"
     },
     {
       "id": "c23c696ec040a40e4074",
@@ -2124,7 +2107,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "url": "https://openai.com/index/cogent-security",
-      "collectedAt": "2026-12-28T15:12:18.196Z"
+      "collectedAt": "2026-12-29T10:09:47.736Z"
     },
     {
       "id": "343805d488ec12694882",
@@ -2141,7 +2124,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T19:51:47.000Z",
       "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.477Z"
     },
     {
       "id": "a156b8580e9e9540bab0",
@@ -2158,7 +2141,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T19:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-enterprise-aws-marketplace",
-      "collectedAt": "2026-12-28T15:12:18.196Z"
+      "collectedAt": "2026-12-29T10:09:47.737Z"
     },
     {
       "id": "7440484a6a903eadbe55",
@@ -2175,7 +2158,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T13:00:00.000Z",
       "url": "https://openai.com/index/control-room",
-      "collectedAt": "2026-12-28T15:12:18.196Z"
+      "collectedAt": "2026-12-29T10:09:47.737Z"
     },
     {
       "id": "b003757fbd33185dc87c",
@@ -2192,7 +2175,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/coderabbit-codex-daybreak",
-      "collectedAt": "2026-12-28T15:12:18.196Z"
+      "collectedAt": "2026-12-29T10:09:47.737Z"
     },
     {
       "id": "1a6dc37442d600d7536f",
@@ -2209,7 +2192,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T08:00:00.000Z",
       "url": "https://openai.com/index/kuken",
-      "collectedAt": "2026-12-28T15:12:18.197Z"
+      "collectedAt": "2026-12-29T10:09:47.737Z"
     },
     {
       "id": "e3b7f4c09b9c4f33981b",
@@ -2226,7 +2209,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://openai.com/ads/customers/vistaprint",
-      "collectedAt": "2026-12-28T15:12:18.197Z"
+      "collectedAt": "2026-12-29T10:09:47.737Z"
     },
     {
       "id": "e88a95a31981d784736c",
@@ -2243,7 +2226,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.575Z"
+      "collectedAt": "2026-12-29T10:09:48.573Z"
     },
     {
       "id": "1b990a96225405b47868",
@@ -2260,7 +2243,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T20:00:00.000Z",
       "url": "https://openai.com/index/cultfit-builds-with-codex",
-      "collectedAt": "2026-12-28T15:12:18.197Z"
+      "collectedAt": "2026-12-29T10:09:47.738Z"
     },
     {
       "id": "d1596b6657890bbc71f7",
@@ -2277,7 +2260,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T17:05:16.000Z",
       "url": "https://deepmind.google/blog/gemini-omni-12-flash-fast-and-cost-effective-with-longer-clips/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.477Z"
     },
     {
       "id": "73524ffb13240b069fde",
@@ -2294,7 +2277,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T17:00:00.000Z",
       "url": "https://openai.com/index/australian-universities-ai-native-graduates",
-      "collectedAt": "2026-12-28T15:12:18.197Z"
+      "collectedAt": "2026-12-29T10:09:47.738Z"
     },
     {
       "id": "19917a744f398f405b66",
@@ -2311,7 +2294,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T09:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-cyber",
-      "collectedAt": "2026-12-28T15:12:18.197Z"
+      "collectedAt": "2026-12-29T10:09:47.739Z"
     },
     {
       "id": "873e8e108ed7b5063a1c",
@@ -2328,7 +2311,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T08:00:00.000Z",
       "url": "https://openai.com/index/merge-builds-with-openai",
-      "collectedAt": "2026-12-28T15:12:18.198Z"
+      "collectedAt": "2026-12-29T10:09:47.739Z"
     },
     {
       "id": "8965987cffe62ff69ffe",
@@ -2345,7 +2328,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T00:45:15.000Z",
       "url": "https://openai.com/ads/customers/flipsnack",
-      "collectedAt": "2026-12-28T15:12:18.198Z"
+      "collectedAt": "2026-12-29T10:09:47.739Z"
     },
     {
       "id": "837b6abe06f00c47953c",
@@ -2362,7 +2345,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.573Z"
     },
     {
       "id": "4de8b27be9e0b374feca",
@@ -2379,7 +2362,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-04T14:30:00.000Z",
       "url": "https://openai.com/index/openai-to-acquire-pierre",
-      "collectedAt": "2026-12-28T15:12:18.198Z"
+      "collectedAt": "2026-12-29T10:09:47.740Z"
     },
     {
       "id": "3e8cb3e76220121ce9d2",
@@ -2396,7 +2379,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-04T07:00:00.000Z",
       "url": "https://openai.com/index/daybreak-red-aws-govcloud",
-      "collectedAt": "2026-12-28T15:12:18.198Z"
+      "collectedAt": "2026-12-29T10:09:47.740Z"
     },
     {
       "id": "c874291f59b4b2e4c676",
@@ -2413,7 +2396,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/introducing-images-2-6",
-      "collectedAt": "2026-12-28T15:12:18.199Z"
+      "collectedAt": "2026-12-29T10:09:47.740Z"
     },
     {
       "id": "c53c56c593280d52e6bc",
@@ -2430,7 +2413,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://openai.com/index/devrev-enterprise-self-service",
-      "collectedAt": "2026-12-28T15:12:18.199Z"
+      "collectedAt": "2026-12-29T10:09:47.741Z"
     },
     {
       "id": "99460a138708940e5d89",
@@ -2447,7 +2430,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-04T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.573Z"
     },
     {
       "id": "47c5f65358ae4d253d36",
@@ -2464,7 +2447,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-03T12:00:00.000Z",
       "url": "https://openai.com/index/accelerating-engineering-for-the-physical-world",
-      "collectedAt": "2026-12-28T15:12:18.199Z"
+      "collectedAt": "2026-12-29T10:09:47.741Z"
     },
     {
       "id": "949c7b5db36a2e2daf42",
@@ -2481,7 +2464,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/cisco-cyber",
-      "collectedAt": "2026-12-28T15:12:18.199Z"
+      "collectedAt": "2026-12-29T10:09:47.741Z"
     },
     {
       "id": "4633daa6f18f86c54eb3",
@@ -2498,7 +2481,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-03T08:00:00.000Z",
       "url": "https://openai.com/index/heimstaden",
-      "collectedAt": "2026-12-28T15:12:18.199Z"
+      "collectedAt": "2026-12-29T10:09:47.741Z"
     },
     {
       "id": "92bdd093b6a518bec6ad",
@@ -2515,7 +2498,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-03T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.574Z"
     },
     {
       "id": "6f440249a277a8fbbe16",
@@ -2532,7 +2515,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-02T15:30:00.000Z",
       "url": "https://openai.com/index/scaling-git-at-openai",
-      "collectedAt": "2026-12-28T15:12:18.199Z"
+      "collectedAt": "2026-12-29T10:09:47.742Z"
     },
     {
       "id": "9ed808a8187abb803291",
@@ -2549,7 +2532,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-02T09:00:00.000Z",
       "url": "https://openai.com/index/lifeval",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.742Z"
     },
     {
       "id": "44665529391c2ff9191f",
@@ -2566,7 +2549,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://openai.com/index/qodo-codex-plugin",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.742Z"
     },
     {
       "id": "d175ac2cc4f761a12b94",
@@ -2583,7 +2566,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-11-02T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.574Z"
     },
     {
       "id": "6a84a600fee99150321d",
@@ -2600,7 +2583,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-30T09:00:00.000Z",
       "url": "https://openai.com/index/community-safety-report-and-new-protections-for-teens",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.742Z"
     },
     {
       "id": "b0f21a805013f03c7dca",
@@ -2617,7 +2600,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-30T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.574Z"
     },
     {
       "id": "c4fc9ca3ccc3cbb3f72d",
@@ -2634,7 +2617,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-29T17:00:00.000Z",
       "url": "https://openai.com/index/updated-model-spec",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.743Z"
     },
     {
       "id": "18cef611588a1193dd4a",
@@ -2651,7 +2634,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-29T09:00:00.000Z",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.743Z"
     },
     {
       "id": "fc05e6230607d9f27299",
@@ -2668,7 +2651,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://openai.com/index/credit-saison",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.743Z"
     },
     {
       "id": "9587d6355203807dd506",
@@ -2685,7 +2668,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-29T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.574Z"
     },
     {
       "id": "b3912c20867cd3902d08",
@@ -2702,7 +2685,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-28T19:40:49.000Z",
       "url": "https://openai.com/ads/customers/evernote",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.743Z"
     },
     {
       "id": "ddcd17d7121c57be0600",
@@ -2719,7 +2702,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-28T17:00:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.477Z"
     },
     {
       "id": "24b6bd430275323c0d5b",
@@ -2736,7 +2719,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-28T13:15:00.000Z",
       "url": "https://openai.com/index/openai-servicenow-partnership-expansion",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.744Z"
     },
     {
       "id": "d3623346a5ba4773e870",
@@ -2753,7 +2736,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-28T09:30:00.000Z",
       "url": "https://openai.com/index/legora",
-      "collectedAt": "2026-12-28T15:12:18.200Z"
+      "collectedAt": "2026-12-29T10:09:47.745Z"
     },
     {
       "id": "7d3a7824e5cdde1c9603",
@@ -2770,7 +2753,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-28T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.574Z"
     },
     {
       "id": "0193ff3cd44006bdf062",
@@ -2787,7 +2770,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-27T15:00:00.000Z",
       "url": "https://openai.com/index/retell-ai",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.746Z"
     },
     {
       "id": "c6116b17c346c7c7342b",
@@ -2804,7 +2787,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-27T07:00:00.000Z",
       "url": "https://openai.com/index/oracle-apps-in-chatgpt",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.746Z"
     },
     {
       "id": "a000ebaf269c8ae5d638",
@@ -2821,7 +2804,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-26T22:00:00.000Z",
       "url": "https://openai.com/index/greptile-code-review-codex-astra",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.746Z"
     },
     {
       "id": "50873b3f4c8bbb10f0ed",
@@ -2838,7 +2821,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-26T18:00:00.000Z",
       "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.746Z"
     },
     {
       "id": "32f1798b195a8eeda065",
@@ -2855,7 +2838,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-26T14:30:00.000Z",
       "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.746Z"
     },
     {
       "id": "a78767db11daafd34d6e",
@@ -2872,7 +2855,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-26T13:45:00.000Z",
       "url": "https://openai.com/index/gpt-6-1-sol-coderabbit-code-security",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.747Z"
     },
     {
       "id": "fcbae959cfded2c76bf5",
@@ -2889,7 +2872,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-26T10:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-expanding-world-of-work",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.747Z"
     },
     {
       "id": "d40d5e0ca15ab25db000",
@@ -2906,7 +2889,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-26T07:00:00.000Z",
       "url": "https://openai.com/index/openai-cut-incident-investigation",
-      "collectedAt": "2026-12-28T15:12:18.201Z"
+      "collectedAt": "2026-12-29T10:09:47.747Z"
     },
     {
       "id": "9fc10476b2c18ee0001b",
@@ -2923,7 +2906,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-23T17:00:00.000Z",
       "url": "https://openai.com/index/scaling-storage-one-billion-users-part-two",
-      "collectedAt": "2026-12-28T15:12:18.202Z"
+      "collectedAt": "2026-12-29T10:09:47.747Z"
     },
     {
       "id": "fcd67a8854a80133b3f5",
@@ -2940,7 +2923,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-23T10:00:00.000Z",
       "url": "https://openai.com/index/securing-our-frontier-model-training-environment",
-      "collectedAt": "2026-12-28T15:12:18.202Z"
+      "collectedAt": "2026-12-29T10:09:47.748Z"
     },
     {
       "id": "de8f360d7618ca283160",
@@ -2957,7 +2940,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://openai.com/index/anima",
-      "collectedAt": "2026-12-28T15:12:18.202Z"
+      "collectedAt": "2026-12-29T10:09:47.748Z"
     },
     {
       "id": "12faaea26af29e3628b9",
@@ -2974,7 +2957,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-23T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.575Z"
     },
     {
       "id": "b40a489d3dca13c566ea",
@@ -2991,7 +2974,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-22T19:00:00.000Z",
       "url": "https://openai.com/index/decisions-api",
-      "collectedAt": "2026-12-28T15:12:18.202Z"
+      "collectedAt": "2026-12-29T10:09:47.748Z"
     },
     {
       "id": "e0ac835f8bbbb3d1f9a8",
@@ -3008,7 +2991,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://openai.com/index/uber-chatgpt-work-rollout",
-      "collectedAt": "2026-12-28T15:12:18.202Z"
+      "collectedAt": "2026-12-29T10:09:47.749Z"
     },
     {
       "id": "ca1eb8e9f0d5ad4b65c6",
@@ -3025,7 +3008,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-22T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.576Z"
+      "collectedAt": "2026-12-29T10:09:48.575Z"
     },
     {
       "id": "a7f4cc0f7267a2cd445c",
@@ -3042,7 +3025,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-21T13:00:00.000Z",
       "url": "https://openai.com/index/chatgpt-ads-expands-26-new-countries",
-      "collectedAt": "2026-12-28T15:12:18.203Z"
+      "collectedAt": "2026-12-29T10:09:47.750Z"
     },
     {
       "id": "e26725705d6b7e7f5c32",
@@ -3059,7 +3042,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-21T12:00:00.000Z",
       "url": "https://openai.com/index/openai-models-google-cloud",
-      "collectedAt": "2026-12-28T15:12:18.203Z"
+      "collectedAt": "2026-12-29T10:09:47.749Z"
     },
     {
       "id": "92ca159e84584b28e39e",
@@ -3076,7 +3059,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-21T07:00:00.000Z",
       "url": "https://openai.com/index/building-chatgpt-ad-stack",
-      "collectedAt": "2026-12-28T15:12:18.203Z"
+      "collectedAt": "2026-12-29T10:09:47.750Z"
     },
     {
       "id": "f99f7ec39c9e42b8cdb5",
@@ -3093,7 +3076,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://openai.com/index/cloudflare-cyber",
-      "collectedAt": "2026-12-28T15:12:18.203Z"
+      "collectedAt": "2026-12-29T10:09:47.750Z"
     },
     {
       "id": "0ce4f81341f84770cb28",
@@ -3110,7 +3093,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-21T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.577Z"
+      "collectedAt": "2026-12-29T10:09:48.575Z"
     },
     {
       "id": "c4b1ed46c0fe160229ee",
@@ -3127,7 +3110,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-20T10:00:00.000Z",
       "url": "https://openai.com/index/ted-taylor-restaurant",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.750Z"
     },
     {
       "id": "a880df1b302f86a910fe",
@@ -3144,7 +3127,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-20T07:00:00.000Z",
       "url": "https://openai.com/index/terminal-x",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.750Z"
     },
     {
       "id": "16ee5437764d50779581",
@@ -3161,7 +3144,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-20T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.577Z"
+      "collectedAt": "2026-12-29T10:09:48.575Z"
     },
     {
       "id": "b330f85b4b03f521aa49",
@@ -3178,7 +3161,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-19T12:00:00.000Z",
       "url": "https://openai.com/index/low-resource-programming-languages",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.751Z"
     },
     {
       "id": "0ac6bba12ed4c8cbdc20",
@@ -3212,7 +3195,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/localiza-generative-ai",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.751Z"
     },
     {
       "id": "64b4b57c169ea93d3501",
@@ -3229,7 +3212,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/stack-overflow-chatgpt-plugin",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.751Z"
     },
     {
       "id": "29c23cec52be23e1fea0",
@@ -3246,7 +3229,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-16T00:00:00.000Z",
       "url": "https://openai.com/index/benefit-street-partners",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.751Z"
     },
     {
       "id": "4ed6df5c15d558fd63cd",
@@ -3263,7 +3246,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-15T19:00:00.000Z",
       "url": "https://openai.com/index/introducing-the-rosalind-academic-plan",
-      "collectedAt": "2026-12-28T15:12:18.204Z"
+      "collectedAt": "2026-12-29T10:09:47.752Z"
     },
     {
       "id": "18610e08c678bc8aded1",
@@ -3280,7 +3263,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-15T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.577Z"
+      "collectedAt": "2026-12-29T10:09:48.576Z"
     },
     {
       "id": "ae07909e220d84ba5298",
@@ -3297,7 +3280,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-14T12:00:00.000Z",
       "url": "https://openai.com/index/amp-beyond-coding",
-      "collectedAt": "2026-12-28T15:12:18.205Z"
+      "collectedAt": "2026-12-29T10:09:47.752Z"
     },
     {
       "id": "5af941d3347cd0b31e08",
@@ -3314,7 +3297,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-14T07:00:00.000Z",
       "url": "https://openai.com/index/third-moment-research",
-      "collectedAt": "2026-12-28T15:12:18.206Z"
+      "collectedAt": "2026-12-29T10:09:47.752Z"
     },
     {
       "id": "6725a25b1257a6d7abcf",
@@ -3331,7 +3314,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-14T02:00:14.000Z",
       "url": "https://deepmind.google/blog/on-device-ai-scam-detection-mddi/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.477Z"
     },
     {
       "id": "d6c85c4d2f3339abada7",
@@ -3348,7 +3331,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-14T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.577Z"
+      "collectedAt": "2026-12-29T10:09:48.576Z"
     },
     {
       "id": "ca02af101726c5e29829",
@@ -3365,7 +3348,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-13T19:43:07.000Z",
       "url": "https://deepmind.google/blog/developing-gemini-4-argon-responsibly-and-safely/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.477Z"
     },
     {
       "id": "79730454c4a0d9bd4cd0",
@@ -3382,7 +3365,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-13T16:01:58.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-for-robotics/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.478Z"
     },
     {
       "id": "812075165a6f703bcf0c",
@@ -3399,7 +3382,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-13T16:01:52.000Z",
       "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.478Z"
     },
     {
       "id": "88d109f9ffb73d1e9149",
@@ -3416,7 +3399,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-13T12:00:00.000Z",
       "url": "https://openai.com/index/higgsfield-longer-videos-voice",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.752Z"
     },
     {
       "id": "c3e57db0842e8aa78965",
@@ -3433,7 +3416,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-13T00:00:00.000Z",
       "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-28T15:12:21.205Z"
+      "collectedAt": "2026-12-29T10:09:48.800Z"
     },
     {
       "id": "6e4f5b7a123143776f19",
@@ -3450,7 +3433,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-09T07:00:00.000Z",
       "url": "https://openai.com/index/asana-browser-agent",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.753Z"
     },
     {
       "id": "42e888a7cc19b4d85cd0",
@@ -3467,7 +3450,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-09T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.577Z"
+      "collectedAt": "2026-12-29T10:09:48.576Z"
     },
     {
       "id": "ea6e3024027050fefc4a",
@@ -3484,7 +3467,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-08T16:00:00.000Z",
       "url": "https://openai.com/index/oracle",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.753Z"
     },
     {
       "id": "5e179cf9fc5230516601",
@@ -3501,7 +3484,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/pollo-ai",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.753Z"
     },
     {
       "id": "f45224b70875029b06cb",
@@ -3518,7 +3501,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-08T12:00:00.000Z",
       "url": "https://openai.com/index/legalon-halves-codex-costs",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.753Z"
     },
     {
       "id": "b00b251fbd09fd510cf8",
@@ -3535,7 +3518,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-08T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.577Z"
+      "collectedAt": "2026-12-29T10:09:48.576Z"
     },
     {
       "id": "053572bc3d224707807d",
@@ -3552,7 +3535,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-07T12:00:00.000Z",
       "url": "https://openai.com/index/teens-learn-and-plan",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.753Z"
     },
     {
       "id": "e570b3aeb15445d9fd65",
@@ -3569,7 +3552,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-07T07:00:00.000Z",
       "url": "https://openai.com/index/radisson",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.754Z"
     },
     {
       "id": "44e7004c56ab653cde6e",
@@ -3586,7 +3569,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://openai.com/index/gpt-6-for-everyone",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.754Z"
     },
     {
       "id": "02a4f216cde7ea519cea",
@@ -3603,7 +3586,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-07T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.578Z"
+      "collectedAt": "2026-12-29T10:09:48.577Z"
     },
     {
       "id": "bb24fa22c53afbb99a4c",
@@ -3620,7 +3603,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-06T19:57:04.000Z",
       "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.478Z"
     },
     {
       "id": "2fb1d1aa61471ba7fc18",
@@ -3637,7 +3620,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-06T16:00:00.000Z",
       "url": "https://openai.com/index/atlassian-partnership",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.754Z"
     },
     {
       "id": "d08e77e6d7627ad2dedc",
@@ -3654,7 +3637,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/jump-trading",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.754Z"
     },
     {
       "id": "f468f3b992b29140bb8c",
@@ -3671,7 +3654,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-06T12:00:00.000Z",
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
-      "collectedAt": "2026-12-28T15:12:18.207Z"
+      "collectedAt": "2026-12-29T10:09:47.754Z"
     },
     {
       "id": "bdb33ded96b07020b0fa",
@@ -3688,7 +3671,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-06T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.578Z"
+      "collectedAt": "2026-12-29T10:09:48.577Z"
     },
     {
       "id": "aa83e0567f81baa77a53",
@@ -3705,7 +3688,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-05T10:00:00.000Z",
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.755Z"
     },
     {
       "id": "59441074197a9d52b588",
@@ -3722,7 +3705,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-05T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.578Z"
+      "collectedAt": "2026-12-29T10:09:48.577Z"
     },
     {
       "id": "384626120891883ee8e2",
@@ -3739,7 +3722,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-02T16:15:00.000Z",
       "url": "https://openai.com/index/practical-guide-building-gpt-6",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.755Z"
     },
     {
       "id": "b4075fea819f5adf3283",
@@ -3756,7 +3739,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-02T00:00:00.000Z",
       "url": "https://openai.com/index/chatham-financial",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.755Z"
     },
     {
       "id": "f1ee3e7d0793c6d93b3a",
@@ -3773,7 +3756,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-01T16:00:00.000Z",
       "url": "https://openai.com/index/albertsons-reimagining-retail",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.755Z"
     },
     {
       "id": "13ae9b523ea82b817626",
@@ -3790,7 +3773,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://openai.com/index/the-den-family-social",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.756Z"
     },
     {
       "id": "7a981bb6a8fec202e200",
@@ -3807,7 +3790,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-10-01T00:00:00.000Z",
       "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.578Z"
+      "collectedAt": "2026-12-29T10:09:48.578Z"
     },
     {
       "id": "29505882ef55b3b17452",
@@ -3824,7 +3807,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-09-30T20:01:45.000Z",
       "url": "https://deepmind.google/blog/gemini-4-argon-our-next-era-of-frontier-intelligence/",
-      "collectedAt": "2026-12-28T15:12:21.930Z"
+      "collectedAt": "2026-12-29T10:09:49.478Z"
     },
     {
       "id": "7b79633fb1d94ee1fafd",
@@ -3841,58 +3824,7 @@
       "translationStatus": "translated",
       "publishedAt": "2026-09-30T10:30:00.000Z",
       "url": "https://openai.com/index/disrupting-a-coordinated-model-distillation-campaign",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
-    },
-    {
-      "id": "7a44f16e721d71f3a40a",
-      "sourceId": "claude-platform",
-      "company": "Anthropic",
-      "product": "Claude",
-      "kind": "api",
-      "title": "In Python SDK 1.10.0, TypeScript SDK 0.130.0, C# SDK 12.52.0, Go SDK 1.77.0, Java SDK 2.67.0, PHP SDK 0.53.0, Ruby SDK 1.75.0, and version 1.37.0 of the ant CLI, the Admin API meth",
-      "summary": "In Python SDK 1.10.0, TypeScript SDK 0.130.0, C# SDK 12.52.0, Go SDK 1.77.0, Java SDK 2.67.0, PHP SDK 0.53.0, Ruby SDK 1.75.0, and version 1.37.0 of the ant CLI, the Admin API methods for organization info, members, invites, workspaces, API keys, rate limits, service accounts, workload identity federation, customer-managed encryption keys, and compliance settings are out of beta: call them under client.organization and ant organization. These releases also keep client.beta.organization and ant beta:organization. We announced the deprecation of the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929), with retirement on the Claude API scheduled for November 30, 2026. We recommend migrating to Claude Sonnet 5.5. Read more in Model deprecations.",
-      "content": "In Python SDK 1.10.0, TypeScript SDK 0.130.0, C# SDK 12.52.0, Go SDK 1.77.0, Java SDK 2.67.0, PHP SDK 0.53.0, Ruby SDK 1.75.0, and version 1.37.0 of the ant CLI, the Admin API methods for organization info, members, invites, workspaces, API keys, rate limits, service accounts, workload identity federation, customer-managed encryption keys, and compliance settings are out of beta: call them under client.organization and ant organization. These releases also keep client.beta.organization and ant beta:organization. We announced the deprecation of the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929), with retirement on the Claude API scheduled for November 30, 2026. We recommend migrating to Claude Sonnet 5.5. Read more in Model deprecations.",
-      "contentZh": "在 Python SDK 1.10.0、TypeScript SDK 0.130.0、C# SDK 12.52.0、Go SDK 1.77.0、Java SDK 2.67.0、PHP SDK 0.53.0、Ruby SDK 1.75.0 以及 ant CLI 1.37.0 版本中，用于组织信息、成员、邀请、工作区、API 密钥、速率限制、服务账户、工作负载身份联合、客户管理加密密钥和合规设置的 Admin API 方法已结束测试阶段：请在 client.organization 和 ant organization 下调用它们。这些版本也保留了 client.beta.organization 和 ant beta:organization。我们宣布弃用 Claude Sonnet 4.5 模型（claude-sonnet-4-5-20250929），其在 Claude API 上的退役时间定于 2026 年 11 月 30 日。我们建议迁移到 Claude Sonnet 5.5。更多信息请阅读模型弃用。",
-      "titleZh": "在 Python SDK 1.10.0、TypeScript SDK 0.130.0、C# SDK 12.52.0、Go SDK 1.77.0、Java SDK 2.67.0、PHP SDK 0.53.0、Ruby SDK 1.75.0 以及 ant CLI 1.37.0 版本中，Admin API 方法",
-      "summaryZh": "在 Python SDK 1.10.0、TypeScript SDK 0.130.0、C# SDK 12.52.0、Go SDK 1.77.0、Java SDK 2.67.0、PHP SDK 0.53.0、Ruby SDK 1.75.0 以及 ant CLI 1.37.0 版本中，用于组织信息、成员、邀请、工作区、API 密钥、速率限制、服务账户、工作负载身份联合、客户管理加密密钥和合规设置的 Admin API 方法已结束 beta：在 client.organization 和 ant organization 下调用它们。这些版本也保留了 client.beta.organization 和 ant beta:organization。我们宣布弃用 Claude Sonnet 4.5 模型（claude-sonnet-4-5-20250929），其在 Claude API 上的退役计划定于 2026 年 11 月 30 日。我们建议迁移到 Claude Sonnet 5.5。在 Model deprecations 中阅读更多内容。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-09-30T00:00:00.000Z",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "collectedAt": "2026-12-28T15:12:19.578Z"
-    },
-    {
-      "id": "14a93593dd29d9cce2e2",
-      "sourceId": "gemini-apps",
-      "company": "Google",
-      "product": "Gemini",
-      "kind": "product",
-      "title": "Let skills in Gemini tackle your most repetitive tasks What: Today we’re rolling out skills directly into the Gemini chat globally1.",
-      "summary": "Let skills in Gemini tackle your most repetitive tasks What: Today we’re rolling out skills directly into the Gemini chat globally1. Skills are a reusable set of instructions that tell Gemini how to handle specific tasks. Think of them as saved shortcuts to faster prompting. Gemini can now help you build custom skills from your chats and automatically run them whenever you enter a matching prompt. For bigger tasks, you can stack multiple skills together at the same time — like combining a writing style skill with a brand guidelines skill to create on-brand assets in your voice. Skills will soon replace Gems as the tool for tailoring instructions for specific tasks. To make this transition seamless, we will automatically migrate your Gems into skills when Gems go away. You can learn more about how to transition your Gems into skills by visiting our help center. Why: We want to help you spend less time prompting and more time doing. With skills, you can save your most-used instructions once and run them endlessly – so you can skip the repetitive prompting and jump straight to the results. 1 currently available to 18+ and coming to more users soon.",
-      "content": "Let skills in Gemini tackle your most repetitive tasks What: Today we’re rolling out skills directly into the Gemini chat globally1. Skills are a reusable set of instructions that tell Gemini how to handle specific tasks. Think of them as saved shortcuts to faster prompting. Gemini can now help you build custom skills from your chats and automatically run them whenever you enter a matching prompt. For bigger tasks, you can stack multiple skills together at the same time — like combining a writing style skill with a brand guidelines skill to create on-brand assets in your voice. Skills will soon replace Gems as the tool for tailoring instructions for specific tasks. To make this transition seamless, we will automatically migrate your Gems into skills when Gems go away. You can learn more about how to transition your Gems into skills by visiting our help center. Why: We want to help you spend less time prompting and more time doing. With skills, you can save your most-used instructions once and run them endlessly – so you can skip the repetitive prompting and jump straight to the results. 1 currently available to 18+ and coming to more users soon.",
-      "contentZh": "让 Gemini 中的技能处理你最重复的任务 内容：今天，我们在全球范围内将技能直接引入 Gemini 聊天1。技能是一组可复用的指令，告诉 Gemini 如何处理特定任务。可以把它们看作保存好的快捷方式，让提示更快。Gemini 现在可以帮助你从聊天中构建自定义技能，并在你输入匹配提示时自动运行它们。对于更大的任务，你可以同时叠加多个技能——比如将写作风格技能与品牌指南技能结合，以你的语气创建符合品牌调性的资产。技能很快将取代 Gems，成为为特定任务定制指令的工具。为了让这一过渡无缝进行，当 Gems 停用时，我们会自动将你的 Gems 迁移为技能。你可以访问我们的帮助中心，了解更多关于如何将你的 Gems 过渡为技能的信息。原因：我们希望帮助你减少花在提示上的时间，把更多时间用于做事。借助技能，你可以将最常用的指令保存一次并无限运行——这样你就可以跳过重复提示，直接获得结果。1 目前面向 18 岁及以上用户开放，即将面向更多用户推出。",
-      "titleZh": "让 Gemini 中的技能处理你最重复的任务 内容：今天我们在全球范围内将技能直接引入 Gemini 聊天1。",
-      "summaryZh": "让 Gemini 中的技能处理你最重复的任务 内容：今天我们在全球范围内将技能直接引入 Gemini 聊天1。技能是一组可复用的指令，告诉 Gemini 如何处理特定任务。可以把它们看作保存下来的快捷方式，让提示更快。Gemini 现在可以帮助你从聊天中构建自定义技能，并在你输入匹配的提示时自动运行它们。对于更大的任务，你可以同时叠加多个技能——比如将写作风格技能与品牌指南技能结合，以你的语气创建符合品牌调性的资产。技能很快将取代 Gems，成为为特定任务定制指令的工具。为使这一过渡无缝进行，当 Gems 停用时，我们将自动把你的 Gems 迁移为技能。你可以访问我们的帮助中心，了解更多关于如何将 Gems 过渡为技能的信息。原因：我们希望帮助你减少花在提示上的时间，把更多时间用于做事。借助技能，你可以将最常用的指令保存一次并无限次运行——这样你就可以跳过重复的提示，直接获得结果。1 目前面向 18 岁以上用户提供，即将面向更多用户推出。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-09-30T00:00:00.000Z",
-      "url": "https://gemini.google/us/release-notes/?hl=en",
-      "collectedAt": "2026-12-28T15:12:21.205Z"
-    },
-    {
-      "id": "dec3c56087ecf835f793",
-      "sourceId": "openai-news",
-      "company": "OpenAI",
-      "product": "GPT",
-      "kind": "news",
-      "title": "Introducing GPT-6.1 Sol",
-      "summary": "Meet GPT-6.1 Sol: near-Astra intelligence for coding, computer use, and professional work at one-fifth of Astra’s standard API input and output token prices.",
-      "content": "We’re introducing **GPT-6.1 Sol**, an upgrade to GPT-6 Sol that nearly matches GPT-6 Astra’s intelligence on agentic coding, computer use, and professional work at one-fifth of Astra’s standard input and output token prices. Cached input costs just **$0.10 per million tokens**—95% less than standard input pricing and 50% less than GPT-6 Sol’s cached input pricing—giving developers more room to build and run capable agents that reuse context across requests.\n\nGPT-6.1 Sol offers a new balance of capability and cost for important everyday work. It delivers substantial improvements over GPT-6 Sol across complex professional tasks, from writing and debugging code to understanding documents and executing multi-step business workflows. On several of these evaluations, it approaches GPT-6 Astra’s performance at substantially lower cost.\n\nOn **DeepSWE v1.1**, which evaluates complex software-engineering tasks in real codebases, GPT-6.1 Sol matches GPT-6 Astra at roughly one-fifth of the cost, while eclipsing GPT-6 Sol’s best score by 6.4 percentage points at a lower reasoning effort and cost.\n\nOn **GDP.pdf**, which measures how accurately models answer professional questions using complex PDF documents, including tables, charts, diagrams, and fine-print details, GPT-6.1 Sol scores higher than Opus 5.5 with fallbacks at less than half the cost per task across the tested reasoning settings. It also approaches GPT-6 Astra’s state-of-the-art performance at roughly one-fifth the cost per task.\n\nOn **AutomationBench**, which measures whether agents correctly complete multi-step business workflows, GPT-6.1 Sol scores 2.2 percentage points above Opus 5.5 at medium reasoning effort, at roughly a third of the cost. That score is also up 4.8 percentage points from GPT-6 Sol at the same setting.\n\nGPT-6.1 Sol also makes substantial progress on tasks that require interacting with computer applications. On **OSWorld 2.0**’s offline set, which evaluates agents on demanding computer-use workflows, GPT-6.1 Sol outperforms GPT-6 Sol by seven percentage points at maximum reasoning effort at less than half the cost. It comes within 2.1 percentage points of Astra’s score at maximum reasoning effort at roughly one-seventh the cost per task.\n\nOn **Terminal-Bench Science 0.1**, which evaluates scientific workflows including data analysis, simulation, and theorem proving, GPT-6.1 Sol more than doubles GPT-6 Sol’s score at maximum reasoning effort at less than half the cost per task. At maximum effort, GPT-6.1 Sol costs $5.47 per task on average, compared with $23.21 for Opus 5.5 and $23.80 for Astra, delivering substantial scientific capability at over 75% lower cost than either model.\n\nGPT-6 Astra still achieves the highest score among the models tested at 68.1%, and should be used for the most difficult scientific research tasks.\n\nGPT-6.1 Sol also improves factual accuracy on difficult prompts. Its largest factuality improvement over GPT-6 Sol comes at low reasoning effort, where it reduces the share of responses containing a factual error from 11.4% to 7.7%—a reduction of approximately 32%. Across the tested reasoning settings, its error rate remains within 1.9 percentage points of GPT-6 Astra’s, at less than one-fifth the cost per task.\n\nThis evaluation measures the share of answers containing at least one factual error on de-identified conversations where users flagged an earlier model’s error. These deliberately difficult prompts are not representative of typical usage.\n\nGPT-6.1 Sol shows substantial improvements over GPT-6 Sol in our alignment evaluations, bringing it closer to GPT-6 Astra.\n\nGPT-6.1 Sol is more transparent about its limitations and more reliable at respecting user intent and safety constraints. In challenging evaluations, it shows lower failure rates than GPT-6 Sol on transparency about broken search tools, respecting explicit restrictions, and avoiding unauthorized outcomes during agentic tasks. We observed no attempts to bypass an automated safety reviewer, matching GPT-6 Astra and GPT-6 Sol. Full details can be found in the [GPT-6.1 Sol system card addendum⁠(opens in a new window)](https://deploymentsafety.openai.com/gpt-6-1-sol).\n\nThe evaluations below deliberately test challenging situations and do not measure failure rates in typical use.\n\n## Pricing and availability\n\nGPT-6.1 Sol is available starting today to all Plus, Pro, Business, Enterprise, and Edu users in ChatGPT Work and Codex. GPT-6.1 Sol is not yet available in Chat. Developers can also access it through the OpenAI API as gpt-6.1-sol. Its standard API prices are $2 per million input tokens, $0.10 per million cached input tokens, and $10 per million output tokens. In the coming days, we’ll also offer GPT-6.1 Sol [Ultrafast⁠](https://openai.com/index/devday-2026-recap), with up to 8x faster token generation compared to its standard speed in Codex.",
-      "contentZh": "我们推出 **GPT-6.1 Sol**，这是对 GPT-6 Sol 的升级，在智能体编程、计算机使用和专业工作方面，其智能水平几乎与 GPT-6 Astra 相当，而标准输入和输出 token 价格仅为 Astra 的五分之一。缓存输入成本仅为**每百万 token 0.10 美元**——比标准输入价格低 95%，比 GPT-6 Sol 的缓存输入价格低 50%——为开发者提供了更多空间来构建和运行能够在多次请求间复用上下文的强大智能体。\n\nGPT-6.1 Sol 为重要的日常工作提供了能力与成本的新平衡。在从编写和调试代码到理解文档和执行多步骤业务工作流的复杂专业任务上，它相比 GPT-6 Sol 实现了大幅改进。在其中若干评估中，它以显著更低的成本接近 GPT-6 Astra 的性能。\n\n在 **DeepSWE v1.1** 上——该评估衡量真实代码库中的复杂软件工程任务——GPT-6.1 Sol 以约五分之一的成本达到与 GPT-6 Astra 相当的水平，同时在更低的推理努力和成本下，以 6.4 个百分点的优势超越了 GPT-6 Sol 的最佳得分。\n\n在 **GDP.pdf** 上——该评估衡量模型使用复杂 PDF 文档（包括表格、图表、示意图和细小印刷细节）回答专业问题的准确程度——GPT-6.1 Sol 在测试的推理设置下，得分高于带 fallbacks 的 Opus 5.5，且每任务成本不到其一半。它还在每任务成本约为五分之一的情况下，接近 GPT-6 Astra 的最先进性能。\n\n在 **AutomationBench** 上——该评估衡量智能体是否正确完成多步骤业务工作流——GPT-6.1 Sol 在中等推理努力下得分比 Opus 5.5 高 2.2 个百分点，成本约为其三分之一。在相同设置下，该得分也比 GPT-6 Sol 高出 4.8 个百分点。\n\nGPT-6.1 Sol 在需要与计算机应用程序交互的任务上也取得了实质性进展。在 **OSWorld 2.0** 的离线集上——该评估在要求严苛的计算机使用工作流上衡量智能体——GPT-6.1 Sol 在最大推理努力下以不到一半的成本比 GPT-6 Sol 高出七个百分点。在最大推理努力下，其得分与 Astra 相差 2.1 个百分点以内，而每任务成本约为其七分之一。\n\n在 **Terminal-Bench Science 0.1** 上——该评估衡量包括数据分析、模拟和定理证明在内的科学工作流——GPT-6.1 Sol 在最大推理努力下得分是 GPT-6 Sol 的两倍多，而每任务成本不到其一半。在最大努力下，GPT-6.1 Sol 平均每任务成本为 5.47 美元，而 Opus 5.5 为 23.21 美元，Astra 为 23.80 美元，以比这两个模型低 75% 以上的成本提供强大的科学能力。\n\nGPT-6 Astra 在测试的模型中仍以 68.1% 取得最高得分，应将其用于最困难的科学研究任务。\n\nGPT-6.1 Sol 还提高了在困难提示上的事实准确性。其相对于 GPT-6 Sol 的最大事实性改进出现在低推理努力下，将包含事实错误的回复占比从 11.4% 降至 7.7%——降低了约 32%。在测试的推理设置中，其错误率与 GPT-6 Astra 保持在 1.9 个百分点以内，而每任务成本不到其五分之一。\n\n该评估衡量的是在用户标记了早期模型错误的去标识化对话中，包含至少一个事实错误的答案占比。这些刻意设置的困难提示并不代表典型使用情况。\n\nGPT-6.1 Sol 在我们的对齐评估中相比 GPT-6 Sol 显示出实质性改进，使其更接近 GPT-6 Astra。\n\nGPT-6.1 Sol 对其局限性更加透明，并且在尊重用户意图和安全约束方面更加可靠。在具有挑战性的评估中，它在搜索工具故障的透明度、遵守明确限制以及在智能体任务中避免未经授权的后果方面，失败率低于 GPT-6 Sol。我们未观察到任何绕过自动安全审查器的尝试，与 GPT-6 Astra 和 GPT-6 Sol 一致。完整细节可在 [GPT-6.1 Sol 系统卡附录⁠（在新窗口中打开）](https://deploymentsafety.openai.com/gpt-6-1-sol)中找到。\n\n以下评估刻意测试具有挑战性的情况，并不衡量典型使用中的失败率。\n\n## 定价与可用性\n\nGPT-6.1 Sol 从今天起面向 ChatGPT Work 和 Codex 中的所有 Plus、Pro、Business、Enterprise 和 Edu 用户提供。GPT-6.1 Sol 尚未在 Chat 中提供。开发者还可以通过 OpenAI API 以 gpt-6.1-sol 访问它。其标准 API 价格为每百万输入 token 2 美元、每百万缓存输入 token 0.10 美元、每百万输出 token 10 美元。未来几天，我们还将提供 GPT-6.1 Sol [Ultrafast⁠](https://openai.com/index/devday-2026-recap)，在 Codex 中其 token 生成速度相比标准速度最高可快 8 倍。",
-      "titleZh": "隆重推出 GPT-6.1 Sol",
-      "summaryZh": "认识 GPT-6.1 Sol：接近 Astra 的智能，适用于编程、计算机使用和专业工作，其标准 API 输入和输出 token 价格仅为 Astra 的五分之一。",
-      "translationStatus": "translated",
-      "publishedAt": "2026-09-29T17:00:00.000Z",
-      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-      "collectedAt": "2026-12-28T15:12:18.208Z"
+      "collectedAt": "2026-12-29T10:09:47.756Z"
     },
     {
       "id": "98d7349379f3f9e1561b",
